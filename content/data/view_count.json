@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T01:09:40.457668",
+  "last_updated": "2026-11-29T01:10:29.191613",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -21,9 +21,9 @@
     },
     {
       "url": "/2025/05/21/securing-mcp-with-oidc-and-oidc-a-identity-aware-gateway/",
-      "views": 1959,
-      "avg_duration_seconds": 184.1,
-      "engagement_rate": 68.35
+      "views": 1961,
+      "avg_duration_seconds": 183.9,
+      "engagement_rate": 68.38
     },
     {
       "url": "/2026/01/04/a-year-with-cursor-how-my-workflow-evolved-from-agent-to-architect/",
@@ -45,9 +45,9 @@
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
-      "views": 1251,
-      "avg_duration_seconds": 132.1,
-      "engagement_rate": 93.83
+      "views": 1253,
+      "avg_duration_seconds": 131.9,
+      "engagement_rate": 93.84
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
@@ -63,15 +63,15 @@
     },
     {
       "url": "/2023/05/02/hybrid-search-for-e-commerce-with-pinecone-and-LLM/",
-      "views": 1000,
-      "avg_duration_seconds": 97.3,
-      "engagement_rate": 55.5
+      "views": 1002,
+      "avg_duration_seconds": 97.1,
+      "engagement_rate": 55.58
     },
     {
       "url": "/2026/02/01/openclaw-and-the-rise-of-user-built-intelligence-a-wake-up-call-for-saas/",
-      "views": 977,
-      "avg_duration_seconds": 103.9,
-      "engagement_rate": 94.34
+      "views": 979,
+      "avg_duration_seconds": 103.7,
+      "engagement_rate": 94.35
     },
     {
       "url": "/2025/09/09/beyond-non-deterministic-deconstructing-the-illusion-of-randomness-in-llms/",
@@ -189,9 +189,9 @@
     },
     {
       "url": "/2025/07/15/do-agents-need-their-own-identity/",
-      "views": 211,
-      "avg_duration_seconds": 36.6,
-      "engagement_rate": 84.68
+      "views": 215,
+      "avg_duration_seconds": 36.0,
+      "engagement_rate": 84.95
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-a-beginners-guide/",
