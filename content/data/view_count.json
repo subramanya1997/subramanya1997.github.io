@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T01:11:07.514034",
+  "last_updated": "2026-12-01T01:23:41.947458",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -9,9 +9,9 @@
     },
     {
       "url": "/2025/04/28/oidc-a-proposal/",
-      "views": 4008,
-      "avg_duration_seconds": 168.3,
-      "engagement_rate": 64.82
+      "views": 4009,
+      "avg_duration_seconds": 168.2,
+      "engagement_rate": 64.79
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
@@ -39,9 +39,9 @@
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
-      "views": 1413,
-      "avg_duration_seconds": 101.0,
-      "engagement_rate": 95.02
+      "views": 1416,
+      "avg_duration_seconds": 100.8,
+      "engagement_rate": 95.04
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
@@ -81,9 +81,9 @@
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
-      "views": 790,
-      "avg_duration_seconds": 135.8,
-      "engagement_rate": 92.46
+      "views": 794,
+      "avg_duration_seconds": 135.2,
+      "engagement_rate": 92.49
     },
     {
       "url": "/2025/11/20/the-governance-stack-operationalizing-ai-agent-governance-at-enterprise-scale/",
@@ -93,15 +93,15 @@
     },
     {
       "url": "/2025/12/01/mcp-enterprise-readiness-how-the-2025-11-25-spec-closes-the-production-gap/",
-      "views": 723,
-      "avg_duration_seconds": 124.0,
-      "engagement_rate": 90.63
+      "views": 727,
+      "avg_duration_seconds": 123.4,
+      "engagement_rate": 90.67
     },
     {
       "url": "/2025/12/10/from-boom-to-build-out-the-state-of-enterprise-ai-in-2026/",
-      "views": 673,
-      "avg_duration_seconds": 106.9,
-      "engagement_rate": 92.66
+      "views": 676,
+      "avg_duration_seconds": 106.2,
+      "engagement_rate": 92.41
     },
     {
       "url": "/2026/04/23/context-engineering-why-prompt-engineering-was-never-enough/",
@@ -111,15 +111,15 @@
     },
     {
       "url": "/2026/01/19/the-agentic-workspace-a-strategic-imperative-for-the-next-era-of-saas/",
-      "views": 635,
-      "avg_duration_seconds": 94.0,
-      "engagement_rate": 93.36
+      "views": 637,
+      "avg_duration_seconds": 93.8,
+      "engagement_rate": 93.38
     },
     {
       "url": "/2025/06/21/from-gateway-to-guardian-the-evolution-of-mcp-security/",
-      "views": 469,
-      "avg_duration_seconds": 41.7,
-      "engagement_rate": 62.8
+      "views": 471,
+      "avg_duration_seconds": 41.5,
+      "engagement_rate": 62.96
     },
     {
       "url": "/2026/08/17/break-in-break-out-ai-agent-security-in-2026/",
@@ -195,9 +195,9 @@
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-a-beginners-guide/",
-      "views": 208,
-      "avg_duration_seconds": 10.7,
-      "engagement_rate": 76.15
+      "views": 210,
+      "avg_duration_seconds": 10.6,
+      "engagement_rate": 76.37
     },
     {
       "url": "/2023/06/10/enhancing-document-interactions/",
@@ -219,9 +219,9 @@
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
-      "views": 160,
-      "avg_duration_seconds": 33.2,
-      "engagement_rate": 88.34
+      "views": 162,
+      "avg_duration_seconds": 32.9,
+      "engagement_rate": 88.48
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-advanced-techniques-and-best-practices/",
