@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T01:23:41.947458",
+  "last_updated": "2026-12-02T01:21:40.553568",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -10,14 +10,14 @@
     {
       "url": "/2025/04/28/oidc-a-proposal/",
       "views": 4009,
-      "avg_duration_seconds": 168.2,
-      "engagement_rate": 64.79
+      "avg_duration_seconds": 168.1,
+      "engagement_rate": 64.78
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
-      "views": 2789,
-      "avg_duration_seconds": 321.6,
-      "engagement_rate": 90.56
+      "views": 2799,
+      "avg_duration_seconds": 320.7,
+      "engagement_rate": 90.62
     },
     {
       "url": "/2025/05/21/securing-mcp-with-oidc-and-oidc-a-identity-aware-gateway/",
@@ -39,9 +39,9 @@
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
-      "views": 1416,
-      "avg_duration_seconds": 100.8,
-      "engagement_rate": 95.04
+      "views": 1417,
+      "avg_duration_seconds": 100.6,
+      "engagement_rate": 94.9
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
@@ -51,9 +51,9 @@
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
-      "views": 1110,
-      "avg_duration_seconds": 305.0,
-      "engagement_rate": 92.15
+      "views": 1116,
+      "avg_duration_seconds": 303.9,
+      "engagement_rate": 92.13
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
@@ -75,21 +75,21 @@
     },
     {
       "url": "/2025/09/09/beyond-non-deterministic-deconstructing-the-illusion-of-randomness-in-llms/",
-      "views": 924,
-      "avg_duration_seconds": 234.3,
-      "engagement_rate": 88.31
+      "views": 926,
+      "avg_duration_seconds": 233.9,
+      "engagement_rate": 88.34
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
-      "views": 794,
-      "avg_duration_seconds": 135.2,
-      "engagement_rate": 92.49
+      "views": 798,
+      "avg_duration_seconds": 134.6,
+      "engagement_rate": 92.53
     },
     {
       "url": "/2025/11/20/the-governance-stack-operationalizing-ai-agent-governance-at-enterprise-scale/",
-      "views": 771,
-      "avg_duration_seconds": 71.7,
-      "engagement_rate": 90.16
+      "views": 773,
+      "avg_duration_seconds": 71.6,
+      "engagement_rate": 90.19
     },
     {
       "url": "/2025/12/01/mcp-enterprise-readiness-how-the-2025-11-25-spec-closes-the-production-gap/",
@@ -111,9 +111,9 @@
     },
     {
       "url": "/2026/01/19/the-agentic-workspace-a-strategic-imperative-for-the-next-era-of-saas/",
-      "views": 637,
-      "avg_duration_seconds": 93.8,
-      "engagement_rate": 93.38
+      "views": 638,
+      "avg_duration_seconds": 93.6,
+      "engagement_rate": 93.23
     },
     {
       "url": "/2025/06/21/from-gateway-to-guardian-the-evolution-of-mcp-security/",
@@ -171,9 +171,9 @@
     },
     {
       "url": "/2022/12/21/version-control/",
-      "views": 243,
-      "avg_duration_seconds": 55.9,
-      "engagement_rate": 72.28
+      "views": 245,
+      "avg_duration_seconds": 55.4,
+      "engagement_rate": 72.51
     },
     {
       "url": "/2024/02/20/a-feat-of-strength-mvp-for-ai-apps/",
@@ -225,9 +225,9 @@
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-advanced-techniques-and-best-practices/",
-      "views": 158,
-      "avg_duration_seconds": 12.8,
-      "engagement_rate": 86.54
+      "views": 159,
+      "avg_duration_seconds": 12.7,
+      "engagement_rate": 86.01
     },
     {
       "url": "/2026/10/16/git-was-built-for-2500-merges-a-day/",
@@ -237,9 +237,9 @@
     },
     {
       "url": "/2026/08/06/fixing-b2b-commerce-search-in-the-age-of-ai/",
-      "views": 138,
-      "avg_duration_seconds": 125.1,
-      "engagement_rate": 97.31
+      "views": 140,
+      "avg_duration_seconds": 123.8,
+      "engagement_rate": 97.34
     },
     {
       "url": "/2026/11/12/oidc-a-eighteen-months-later/",
@@ -249,9 +249,9 @@
     },
     {
       "url": "/2026/09/30/kaggriculture-autoresearch/",
-      "views": 110,
-      "avg_duration_seconds": 88.3,
-      "engagement_rate": 96.29
+      "views": 112,
+      "avg_duration_seconds": 86.8,
+      "engagement_rate": 96.36
     }
   ]
 }
