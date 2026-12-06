@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T01:09:36.041008",
+  "last_updated": "2026-12-06T01:09:05.868062",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -15,8 +15,8 @@
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
-      "views": 2810,
-      "avg_duration_seconds": 320.3,
+      "views": 2812,
+      "avg_duration_seconds": 320.2,
       "engagement_rate": 90.61
     },
     {
@@ -45,9 +45,9 @@
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
-      "views": 1255,
-      "avg_duration_seconds": 131.7,
-      "engagement_rate": 93.85
+      "views": 1257,
+      "avg_duration_seconds": 131.5,
+      "engagement_rate": 93.86
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
@@ -75,9 +75,9 @@
     },
     {
       "url": "/2025/09/09/beyond-non-deterministic-deconstructing-the-illusion-of-randomness-in-llms/",
-      "views": 927,
-      "avg_duration_seconds": 233.7,
-      "engagement_rate": 88.25
+      "views": 929,
+      "avg_duration_seconds": 233.3,
+      "engagement_rate": 88.27
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
@@ -105,9 +105,9 @@
     },
     {
       "url": "/2026/01/19/the-agentic-workspace-a-strategic-imperative-for-the-next-era-of-saas/",
-      "views": 642,
-      "avg_duration_seconds": 93.1,
-      "engagement_rate": 93.27
+      "views": 644,
+      "avg_duration_seconds": 92.9,
+      "engagement_rate": 93.29
     },
     {
       "url": "/2026/04/23/context-engineering-why-prompt-engineering-was-never-enough/",
@@ -171,9 +171,9 @@
     },
     {
       "url": "/2022/12/21/version-control/",
-      "views": 247,
-      "avg_duration_seconds": 55.0,
-      "engagement_rate": 72.74
+      "views": 253,
+      "avg_duration_seconds": 53.7,
+      "engagement_rate": 73.4
     },
     {
       "url": "/2024/02/20/a-feat-of-strength-mvp-for-ai-apps/",
@@ -189,9 +189,9 @@
     },
     {
       "url": "/2025/07/15/do-agents-need-their-own-identity/",
-      "views": 215,
-      "avg_duration_seconds": 36.0,
-      "engagement_rate": 84.95
+      "views": 217,
+      "avg_duration_seconds": 35.7,
+      "engagement_rate": 85.08
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-a-beginners-guide/",
@@ -207,9 +207,9 @@
     },
     {
       "url": "/2025/11/14/from-espionage-to-identity-securing-the-future-of-agentic-ai/",
-      "views": 189,
-      "avg_duration_seconds": 36.8,
-      "engagement_rate": 90.65
+      "views": 190,
+      "avg_duration_seconds": 36.3,
+      "engagement_rate": 89.72
     },
     {
       "url": "/2023/01/04/demystifying-the-shell-scripting-working-with-files-and-directories/",
@@ -219,9 +219,9 @@
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
-      "views": 162,
-      "avg_duration_seconds": 32.9,
-      "engagement_rate": 88.48
+      "views": 166,
+      "avg_duration_seconds": 32.2,
+      "engagement_rate": 88.75
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-advanced-techniques-and-best-practices/",
