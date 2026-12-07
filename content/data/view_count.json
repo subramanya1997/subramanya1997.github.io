@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T01:09:05.868062",
+  "last_updated": "2026-12-07T01:10:44.001649",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -39,21 +39,21 @@
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
-      "views": 1423,
-      "avg_duration_seconds": 100.2,
-      "engagement_rate": 94.91
+      "views": 1427,
+      "avg_duration_seconds": 99.9,
+      "engagement_rate": 94.93
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
-      "views": 1257,
-      "avg_duration_seconds": 131.5,
-      "engagement_rate": 93.86
+      "views": 1259,
+      "avg_duration_seconds": 131.3,
+      "engagement_rate": 93.87
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
-      "views": 1125,
-      "avg_duration_seconds": 302.2,
-      "engagement_rate": 92.12
+      "views": 1127,
+      "avg_duration_seconds": 301.7,
+      "engagement_rate": 92.13
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
@@ -63,9 +63,9 @@
     },
     {
       "url": "/2023/05/02/hybrid-search-for-e-commerce-with-pinecone-and-LLM/",
-      "views": 1004,
-      "avg_duration_seconds": 96.9,
-      "engagement_rate": 55.67
+      "views": 1006,
+      "avg_duration_seconds": 96.7,
+      "engagement_rate": 55.76
     },
     {
       "url": "/2026/02/01/openclaw-and-the-rise-of-user-built-intelligence-a-wake-up-call-for-saas/",
@@ -75,9 +75,9 @@
     },
     {
       "url": "/2025/09/09/beyond-non-deterministic-deconstructing-the-illusion-of-randomness-in-llms/",
-      "views": 929,
-      "avg_duration_seconds": 233.3,
-      "engagement_rate": 88.27
+      "views": 933,
+      "avg_duration_seconds": 232.5,
+      "engagement_rate": 88.32
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
@@ -99,9 +99,9 @@
     },
     {
       "url": "/2025/12/10/from-boom-to-build-out-the-state-of-enterprise-ai-in-2026/",
-      "views": 676,
-      "avg_duration_seconds": 106.2,
-      "engagement_rate": 92.41
+      "views": 678,
+      "avg_duration_seconds": 105.9,
+      "engagement_rate": 92.43
     },
     {
       "url": "/2026/01/19/the-agentic-workspace-a-strategic-imperative-for-the-next-era-of-saas/",
@@ -117,9 +117,9 @@
     },
     {
       "url": "/2025/06/21/from-gateway-to-guardian-the-evolution-of-mcp-security/",
-      "views": 472,
-      "avg_duration_seconds": 41.3,
-      "engagement_rate": 62.67
+      "views": 474,
+      "avg_duration_seconds": 41.1,
+      "engagement_rate": 62.84
     },
     {
       "url": "/2026/08/17/break-in-break-out-ai-agent-security-in-2026/",
@@ -165,15 +165,15 @@
     },
     {
       "url": "/2025/07/21/the-architectural-revolution-why-ai-agents-shatter-traditional-design-patterns/",
-      "views": 264,
-      "avg_duration_seconds": 355.5,
-      "engagement_rate": 88.77
+      "views": 266,
+      "avg_duration_seconds": 353.2,
+      "engagement_rate": 88.84
     },
     {
       "url": "/2022/12/21/version-control/",
-      "views": 253,
-      "avg_duration_seconds": 53.7,
-      "engagement_rate": 73.4
+      "views": 255,
+      "avg_duration_seconds": 53.2,
+      "engagement_rate": 73.62
     },
     {
       "url": "/2024/02/20/a-feat-of-strength-mvp-for-ai-apps/",
@@ -219,9 +219,9 @@
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
-      "views": 166,
-      "avg_duration_seconds": 32.2,
-      "engagement_rate": 88.75
+      "views": 168,
+      "avg_duration_seconds": 31.8,
+      "engagement_rate": 88.88
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-advanced-techniques-and-best-practices/",
@@ -231,9 +231,9 @@
     },
     {
       "url": "/2026/10/16/git-was-built-for-2500-merges-a-day/",
-      "views": 143,
-      "avg_duration_seconds": 91.9,
-      "engagement_rate": 95.99
+      "views": 149,
+      "avg_duration_seconds": 110.3,
+      "engagement_rate": 93.74
     },
     {
       "url": "/2026/08/06/fixing-b2b-commerce-search-in-the-age-of-ai/",
