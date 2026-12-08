@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T01:10:44.001649",
+  "last_updated": "2026-12-08T01:11:01.971929",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -15,21 +15,21 @@
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
-      "views": 2812,
-      "avg_duration_seconds": 320.2,
-      "engagement_rate": 90.61
+      "views": 2814,
+      "avg_duration_seconds": 320.0,
+      "engagement_rate": 90.62
     },
     {
       "url": "/2025/05/21/securing-mcp-with-oidc-and-oidc-a-identity-aware-gateway/",
-      "views": 1963,
-      "avg_duration_seconds": 183.8,
-      "engagement_rate": 68.41
+      "views": 1965,
+      "avg_duration_seconds": 183.6,
+      "engagement_rate": 68.44
     },
     {
       "url": "/2026/01/04/a-year-with-cursor-how-my-workflow-evolved-from-agent-to-architect/",
-      "views": 1930,
-      "avg_duration_seconds": 242.6,
-      "engagement_rate": 93.25
+      "views": 1934,
+      "avg_duration_seconds": 242.1,
+      "engagement_rate": 93.26
     },
     {
       "url": "/2025/12/26/context-graphs-my-thoughts-on-the-trillion-dollar-evolution-of-agentic-memory/",
@@ -39,15 +39,15 @@
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
-      "views": 1427,
-      "avg_duration_seconds": 99.9,
-      "engagement_rate": 94.93
+      "views": 1429,
+      "avg_duration_seconds": 99.8,
+      "engagement_rate": 94.92
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
-      "views": 1259,
-      "avg_duration_seconds": 131.3,
-      "engagement_rate": 93.87
+      "views": 1261,
+      "avg_duration_seconds": 131.1,
+      "engagement_rate": 93.88
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
@@ -81,9 +81,9 @@
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
-      "views": 798,
-      "avg_duration_seconds": 134.6,
-      "engagement_rate": 92.53
+      "views": 799,
+      "avg_duration_seconds": 134.5,
+      "engagement_rate": 92.42
     },
     {
       "url": "/2025/11/20/the-governance-stack-operationalizing-ai-agent-governance-at-enterprise-scale/",
@@ -93,21 +93,21 @@
     },
     {
       "url": "/2025/12/01/mcp-enterprise-readiness-how-the-2025-11-25-spec-closes-the-production-gap/",
-      "views": 733,
-      "avg_duration_seconds": 122.6,
-      "engagement_rate": 90.74
+      "views": 735,
+      "avg_duration_seconds": 122.3,
+      "engagement_rate": 90.77
     },
     {
       "url": "/2025/12/10/from-boom-to-build-out-the-state-of-enterprise-ai-in-2026/",
-      "views": 678,
-      "avg_duration_seconds": 105.9,
-      "engagement_rate": 92.43
+      "views": 679,
+      "avg_duration_seconds": 105.8,
+      "engagement_rate": 92.31
     },
     {
       "url": "/2026/01/19/the-agentic-workspace-a-strategic-imperative-for-the-next-era-of-saas/",
-      "views": 644,
-      "avg_duration_seconds": 92.9,
-      "engagement_rate": 93.29
+      "views": 646,
+      "avg_duration_seconds": 92.6,
+      "engagement_rate": 93.31
     },
     {
       "url": "/2026/04/23/context-engineering-why-prompt-engineering-was-never-enough/",
@@ -117,15 +117,15 @@
     },
     {
       "url": "/2025/06/21/from-gateway-to-guardian-the-evolution-of-mcp-security/",
-      "views": 474,
-      "avg_duration_seconds": 41.1,
-      "engagement_rate": 62.84
+      "views": 476,
+      "avg_duration_seconds": 41.0,
+      "engagement_rate": 62.99
     },
     {
       "url": "/2026/08/17/break-in-break-out-ai-agent-security-in-2026/",
-      "views": 456,
-      "avg_duration_seconds": 128.8,
-      "engagement_rate": 97.48
+      "views": 458,
+      "avg_duration_seconds": 128.2,
+      "engagement_rate": 97.49
     },
     {
       "url": "/2024/01/11/the-nockout-story/",
@@ -176,16 +176,16 @@
       "engagement_rate": 73.62
     },
     {
+      "url": "/2025/11/17/why-private-registries-are-the-future-of-enterprise-agentic-infrastructure/",
+      "views": 242,
+      "avg_duration_seconds": 150.2,
+      "engagement_rate": 87.09
+    },
+    {
       "url": "/2024/02/20/a-feat-of-strength-mvp-for-ai-apps/",
       "views": 240,
       "avg_duration_seconds": 25.1,
       "engagement_rate": 71.11
-    },
-    {
-      "url": "/2025/11/17/why-private-registries-are-the-future-of-enterprise-agentic-infrastructure/",
-      "views": 238,
-      "avg_duration_seconds": 152.2,
-      "engagement_rate": 86.91
     },
     {
       "url": "/2025/07/15/do-agents-need-their-own-identity/",
@@ -231,9 +231,9 @@
     },
     {
       "url": "/2026/10/16/git-was-built-for-2500-merges-a-day/",
-      "views": 149,
-      "avg_duration_seconds": 110.3,
-      "engagement_rate": 93.74
+      "views": 151,
+      "avg_duration_seconds": 108.5,
+      "engagement_rate": 93.84
     },
     {
       "url": "/2026/08/06/fixing-b2b-commerce-search-in-the-age-of-ai/",
@@ -243,9 +243,9 @@
     },
     {
       "url": "/2026/11/12/oidc-a-eighteen-months-later/",
-      "views": 124,
-      "avg_duration_seconds": 115.7,
-      "engagement_rate": 88.73
+      "views": 126,
+      "avg_duration_seconds": 113.5,
+      "engagement_rate": 88.95
     },
     {
       "url": "/2026/09/30/kaggriculture-autoresearch/",
