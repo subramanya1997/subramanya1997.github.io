@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-09T01:09:56.955406",
+  "last_updated": "2026-12-10T01:16:06.817796",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
-      "views": 4513,
+      "views": 4515,
       "avg_duration_seconds": 135.4,
       "engagement_rate": 89.99
     },
     {
       "url": "/2025/04/28/oidc-a-proposal/",
-      "views": 4011,
-      "avg_duration_seconds": 168.1,
-      "engagement_rate": 64.79
+      "views": 4013,
+      "avg_duration_seconds": 168.0,
+      "engagement_rate": 64.82
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
@@ -39,21 +39,21 @@
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
-      "views": 1431,
-      "avg_duration_seconds": 99.6,
-      "engagement_rate": 94.93
+      "views": 1435,
+      "avg_duration_seconds": 99.3,
+      "engagement_rate": 94.94
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
-      "views": 1261,
-      "avg_duration_seconds": 131.1,
-      "engagement_rate": 93.88
+      "views": 1263,
+      "avg_duration_seconds": 130.9,
+      "engagement_rate": 93.89
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
-      "views": 1129,
-      "avg_duration_seconds": 301.2,
-      "engagement_rate": 92.14
+      "views": 1131,
+      "avg_duration_seconds": 300.8,
+      "engagement_rate": 92.15
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
@@ -75,21 +75,21 @@
     },
     {
       "url": "/2025/09/09/beyond-non-deterministic-deconstructing-the-illusion-of-randomness-in-llms/",
-      "views": 935,
-      "avg_duration_seconds": 232.1,
-      "engagement_rate": 88.34
+      "views": 937,
+      "avg_duration_seconds": 231.7,
+      "engagement_rate": 88.36
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
-      "views": 799,
-      "avg_duration_seconds": 134.5,
-      "engagement_rate": 92.42
+      "views": 802,
+      "avg_duration_seconds": 134.1,
+      "engagement_rate": 92.34
     },
     {
       "url": "/2025/11/20/the-governance-stack-operationalizing-ai-agent-governance-at-enterprise-scale/",
-      "views": 775,
-      "avg_duration_seconds": 71.4,
-      "engagement_rate": 90.21
+      "views": 777,
+      "avg_duration_seconds": 71.2,
+      "engagement_rate": 90.24
     },
     {
       "url": "/2025/12/01/mcp-enterprise-readiness-how-the-2025-11-25-spec-closes-the-production-gap/",
@@ -117,15 +117,15 @@
     },
     {
       "url": "/2025/06/21/from-gateway-to-guardian-the-evolution-of-mcp-security/",
-      "views": 478,
-      "avg_duration_seconds": 40.8,
-      "engagement_rate": 63.14
+      "views": 479,
+      "avg_duration_seconds": 40.7,
+      "engagement_rate": 63.01
     },
     {
       "url": "/2026/08/17/break-in-break-out-ai-agent-security-in-2026/",
-      "views": 458,
-      "avg_duration_seconds": 128.2,
-      "engagement_rate": 97.49
+      "views": 460,
+      "avg_duration_seconds": 127.7,
+      "engagement_rate": 97.5
     },
     {
       "url": "/2024/01/11/the-nockout-story/",
@@ -159,9 +159,9 @@
     },
     {
       "url": "/2025/12/07/the-three-platform-problem-in-enterprise-ai/",
-      "views": 274,
-      "avg_duration_seconds": 64.0,
-      "engagement_rate": 96.47
+      "views": 276,
+      "avg_duration_seconds": 63.5,
+      "engagement_rate": 96.5
     },
     {
       "url": "/2025/07/21/the-architectural-revolution-why-ai-agents-shatter-traditional-design-patterns/",
@@ -212,16 +212,16 @@
       "engagement_rate": 89.72
     },
     {
+      "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
+      "views": 172,
+      "avg_duration_seconds": 31.1,
+      "engagement_rate": 89.14
+    },
+    {
       "url": "/2023/01/04/demystifying-the-shell-scripting-working-with-files-and-directories/",
       "views": 170,
       "avg_duration_seconds": 22.8,
       "engagement_rate": 88.12
-    },
-    {
-      "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
-      "views": 168,
-      "avg_duration_seconds": 31.8,
-      "engagement_rate": 88.88
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-advanced-techniques-and-best-practices/",
@@ -243,9 +243,9 @@
     },
     {
       "url": "/2026/11/12/oidc-a-eighteen-months-later/",
-      "views": 127,
-      "avg_duration_seconds": 112.6,
-      "engagement_rate": 87.86
+      "views": 129,
+      "avg_duration_seconds": 110.5,
+      "engagement_rate": 88.1
     },
     {
       "url": "/2026/09/30/kaggriculture-autoresearch/",
