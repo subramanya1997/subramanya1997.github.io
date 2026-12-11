@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T01:16:06.817796",
+  "last_updated": "2026-12-11T01:15:33.181460",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -15,15 +15,15 @@
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
-      "views": 2814,
-      "avg_duration_seconds": 320.0,
+      "views": 2816,
+      "avg_duration_seconds": 319.8,
       "engagement_rate": 90.62
     },
     {
       "url": "/2025/05/21/securing-mcp-with-oidc-and-oidc-a-identity-aware-gateway/",
-      "views": 1965,
-      "avg_duration_seconds": 183.6,
-      "engagement_rate": 68.44
+      "views": 1969,
+      "avg_duration_seconds": 183.2,
+      "engagement_rate": 68.5
     },
     {
       "url": "/2026/01/04/a-year-with-cursor-how-my-workflow-evolved-from-agent-to-architect/",
@@ -69,9 +69,9 @@
     },
     {
       "url": "/2026/02/01/openclaw-and-the-rise-of-user-built-intelligence-a-wake-up-call-for-saas/",
-      "views": 983,
-      "avg_duration_seconds": 103.3,
-      "engagement_rate": 94.37
+      "views": 985,
+      "avg_duration_seconds": 103.1,
+      "engagement_rate": 94.39
     },
     {
       "url": "/2025/09/09/beyond-non-deterministic-deconstructing-the-illusion-of-randomness-in-llms/",
@@ -81,15 +81,15 @@
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
-      "views": 802,
-      "avg_duration_seconds": 134.1,
-      "engagement_rate": 92.34
+      "views": 804,
+      "avg_duration_seconds": 133.9,
+      "engagement_rate": 92.36
     },
     {
       "url": "/2025/11/20/the-governance-stack-operationalizing-ai-agent-governance-at-enterprise-scale/",
-      "views": 777,
-      "avg_duration_seconds": 71.2,
-      "engagement_rate": 90.24
+      "views": 780,
+      "avg_duration_seconds": 71.0,
+      "engagement_rate": 90.14
     },
     {
       "url": "/2025/12/01/mcp-enterprise-readiness-how-the-2025-11-25-spec-closes-the-production-gap/",
@@ -135,9 +135,9 @@
     },
     {
       "url": "/2024/12/10/ai-agents-agentic-security-enterprise-automation/",
-      "views": 356,
-      "avg_duration_seconds": 57.9,
-      "engagement_rate": 74.78
+      "views": 358,
+      "avg_duration_seconds": 57.6,
+      "engagement_rate": 74.92
     },
     {
       "url": "/2025/12/02/the-platform-convergence-why-the-future-of-ai-saas-is-headless-first/",
@@ -243,9 +243,9 @@
     },
     {
       "url": "/2026/11/12/oidc-a-eighteen-months-later/",
-      "views": 129,
-      "avg_duration_seconds": 110.5,
-      "engagement_rate": 88.1
+      "views": 131,
+      "avg_duration_seconds": 108.4,
+      "engagement_rate": 88.34
     },
     {
       "url": "/2026/09/30/kaggriculture-autoresearch/",
