@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T01:15:33.181460",
+  "last_updated": "2026-12-12T01:14:52.189125",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -9,9 +9,9 @@
     },
     {
       "url": "/2025/04/28/oidc-a-proposal/",
-      "views": 4013,
+      "views": 4015,
       "avg_duration_seconds": 168.0,
-      "engagement_rate": 64.82
+      "engagement_rate": 64.85
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
@@ -45,9 +45,9 @@
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
-      "views": 1263,
-      "avg_duration_seconds": 130.9,
-      "engagement_rate": 93.89
+      "views": 1264,
+      "avg_duration_seconds": 130.7,
+      "engagement_rate": 93.75
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
@@ -99,9 +99,9 @@
     },
     {
       "url": "/2025/12/10/from-boom-to-build-out-the-state-of-enterprise-ai-in-2026/",
-      "views": 679,
-      "avg_duration_seconds": 105.8,
-      "engagement_rate": 92.31
+      "views": 681,
+      "avg_duration_seconds": 105.5,
+      "engagement_rate": 92.33
     },
     {
       "url": "/2026/01/19/the-agentic-workspace-a-strategic-imperative-for-the-next-era-of-saas/",
@@ -141,9 +141,9 @@
     },
     {
       "url": "/2025/12/02/the-platform-convergence-why-the-future-of-ai-saas-is-headless-first/",
-      "views": 339,
-      "avg_duration_seconds": 91.3,
-      "engagement_rate": 91.04
+      "views": 341,
+      "avg_duration_seconds": 90.9,
+      "engagement_rate": 90.91
     },
     {
       "url": "/2025/07/01/securing-ai-assistants-digital-ids-for-ai/",
@@ -153,9 +153,9 @@
     },
     {
       "url": "/2026/02/19/the-year-saas-disappeared-into-the-conversation/",
-      "views": 294,
-      "avg_duration_seconds": 611.7,
-      "engagement_rate": 96.35
+      "views": 296,
+      "avg_duration_seconds": 607.7,
+      "engagement_rate": 96.38
     },
     {
       "url": "/2025/12/07/the-three-platform-problem-in-enterprise-ai/",
@@ -189,15 +189,15 @@
     },
     {
       "url": "/2025/07/15/do-agents-need-their-own-identity/",
-      "views": 217,
-      "avg_duration_seconds": 35.7,
-      "engagement_rate": 85.08
+      "views": 219,
+      "avg_duration_seconds": 35.4,
+      "engagement_rate": 85.22
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-a-beginners-guide/",
-      "views": 210,
-      "avg_duration_seconds": 10.6,
-      "engagement_rate": 76.37
+      "views": 216,
+      "avg_duration_seconds": 10.4,
+      "engagement_rate": 77.03
     },
     {
       "url": "/2023/06/10/enhancing-document-interactions/",
