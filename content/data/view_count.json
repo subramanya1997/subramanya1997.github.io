@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-12T01:14:52.189125",
+  "last_updated": "2026-12-13T01:15:30.856573",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
-      "views": 4515,
-      "avg_duration_seconds": 135.4,
-      "engagement_rate": 89.99
+      "views": 4519,
+      "avg_duration_seconds": 135.3,
+      "engagement_rate": 90.0
     },
     {
       "url": "/2025/04/28/oidc-a-proposal/",
@@ -39,15 +39,15 @@
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
-      "views": 1435,
-      "avg_duration_seconds": 99.3,
-      "engagement_rate": 94.94
+      "views": 1437,
+      "avg_duration_seconds": 99.2,
+      "engagement_rate": 94.95
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
-      "views": 1264,
-      "avg_duration_seconds": 130.7,
-      "engagement_rate": 93.75
+      "views": 1266,
+      "avg_duration_seconds": 130.5,
+      "engagement_rate": 93.76
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
@@ -57,9 +57,9 @@
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
-      "views": 1025,
-      "avg_duration_seconds": 166.1,
-      "engagement_rate": 92.19
+      "views": 1027,
+      "avg_duration_seconds": 165.8,
+      "engagement_rate": 92.2
     },
     {
       "url": "/2023/05/02/hybrid-search-for-e-commerce-with-pinecone-and-LLM/",
@@ -81,9 +81,9 @@
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
-      "views": 804,
-      "avg_duration_seconds": 133.9,
-      "engagement_rate": 92.36
+      "views": 806,
+      "avg_duration_seconds": 133.6,
+      "engagement_rate": 92.24
     },
     {
       "url": "/2025/11/20/the-governance-stack-operationalizing-ai-agent-governance-at-enterprise-scale/",
@@ -93,9 +93,9 @@
     },
     {
       "url": "/2025/12/01/mcp-enterprise-readiness-how-the-2025-11-25-spec-closes-the-production-gap/",
-      "views": 735,
-      "avg_duration_seconds": 122.3,
-      "engagement_rate": 90.77
+      "views": 737,
+      "avg_duration_seconds": 122.0,
+      "engagement_rate": 90.79
     },
     {
       "url": "/2025/12/10/from-boom-to-build-out-the-state-of-enterprise-ai-in-2026/",
@@ -135,9 +135,9 @@
     },
     {
       "url": "/2024/12/10/ai-agents-agentic-security-enterprise-automation/",
-      "views": 358,
-      "avg_duration_seconds": 57.6,
-      "engagement_rate": 74.92
+      "views": 360,
+      "avg_duration_seconds": 57.3,
+      "engagement_rate": 75.07
     },
     {
       "url": "/2025/12/02/the-platform-convergence-why-the-future-of-ai-saas-is-headless-first/",
