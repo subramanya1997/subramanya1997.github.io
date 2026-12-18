@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-17T01:09:33.741468",
+  "last_updated": "2026-12-18T01:09:07.455163",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
-      "views": 4519,
+      "views": 4522,
       "avg_duration_seconds": 135.3,
-      "engagement_rate": 90.0
+      "engagement_rate": 89.99
     },
     {
       "url": "/2025/04/28/oidc-a-proposal/",
@@ -15,15 +15,15 @@
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
-      "views": 2822,
-      "avg_duration_seconds": 319.6,
+      "views": 2824,
+      "avg_duration_seconds": 319.4,
       "engagement_rate": 90.64
     },
     {
       "url": "/2025/05/21/securing-mcp-with-oidc-and-oidc-a-identity-aware-gateway/",
-      "views": 1973,
-      "avg_duration_seconds": 182.9,
-      "engagement_rate": 68.56
+      "views": 1975,
+      "avg_duration_seconds": 182.7,
+      "engagement_rate": 68.59
     },
     {
       "url": "/2026/01/04/a-year-with-cursor-how-my-workflow-evolved-from-agent-to-architect/",
@@ -45,15 +45,15 @@
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
-      "views": 1266,
-      "avg_duration_seconds": 130.5,
-      "engagement_rate": 93.76
+      "views": 1270,
+      "avg_duration_seconds": 130.1,
+      "engagement_rate": 93.78
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
-      "views": 1136,
-      "avg_duration_seconds": 299.5,
-      "engagement_rate": 92.0
+      "views": 1138,
+      "avg_duration_seconds": 299.1,
+      "engagement_rate": 92.01
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
@@ -75,9 +75,9 @@
     },
     {
       "url": "/2025/09/09/beyond-non-deterministic-deconstructing-the-illusion-of-randomness-in-llms/",
-      "views": 941,
-      "avg_duration_seconds": 230.9,
-      "engagement_rate": 88.4
+      "views": 943,
+      "avg_duration_seconds": 230.5,
+      "engagement_rate": 88.42
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
@@ -105,15 +105,15 @@
     },
     {
       "url": "/2026/01/19/the-agentic-workspace-a-strategic-imperative-for-the-next-era-of-saas/",
-      "views": 655,
-      "avg_duration_seconds": 91.5,
-      "engagement_rate": 93.24
+      "views": 657,
+      "avg_duration_seconds": 91.3,
+      "engagement_rate": 93.26
     },
     {
       "url": "/2026/04/23/context-engineering-why-prompt-engineering-was-never-enough/",
-      "views": 640,
-      "avg_duration_seconds": 168.7,
-      "engagement_rate": 94.27
+      "views": 644,
+      "avg_duration_seconds": 167.9,
+      "engagement_rate": 94.3
     },
     {
       "url": "/2025/06/21/from-gateway-to-guardian-the-evolution-of-mcp-security/",
@@ -136,8 +136,8 @@
     {
       "url": "/2024/12/10/ai-agents-agentic-security-enterprise-automation/",
       "views": 362,
-      "avg_duration_seconds": 57.1,
-      "engagement_rate": 75.41
+      "avg_duration_seconds": 57.0,
+      "engagement_rate": 75.21
     },
     {
       "url": "/2025/12/02/the-platform-convergence-why-the-future-of-ai-saas-is-headless-first/",
@@ -213,9 +213,9 @@
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
-      "views": 172,
-      "avg_duration_seconds": 31.1,
-      "engagement_rate": 89.14
+      "views": 174,
+      "avg_duration_seconds": 30.8,
+      "engagement_rate": 89.26
     },
     {
       "url": "/2023/01/04/demystifying-the-shell-scripting-working-with-files-and-directories/",
@@ -243,15 +243,15 @@
     },
     {
       "url": "/2026/11/12/oidc-a-eighteen-months-later/",
-      "views": 135,
-      "avg_duration_seconds": 104.5,
-      "engagement_rate": 88.78
+      "views": 139,
+      "avg_duration_seconds": 100.9,
+      "engagement_rate": 89.18
     },
     {
       "url": "/2026/09/30/kaggriculture-autoresearch/",
-      "views": 118,
-      "avg_duration_seconds": 84.0,
-      "engagement_rate": 96.55
+      "views": 122,
+      "avg_duration_seconds": 82.2,
+      "engagement_rate": 96.66
     }
   ]
 }
