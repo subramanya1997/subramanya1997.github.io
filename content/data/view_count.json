@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-18T01:09:07.455163",
+  "last_updated": "2026-12-19T01:09:06.794948",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
-      "views": 4522,
+      "views": 4524,
       "avg_duration_seconds": 135.3,
       "engagement_rate": 89.99
     },
@@ -21,9 +21,9 @@
     },
     {
       "url": "/2025/05/21/securing-mcp-with-oidc-and-oidc-a-identity-aware-gateway/",
-      "views": 1975,
-      "avg_duration_seconds": 182.7,
-      "engagement_rate": 68.59
+      "views": 1980,
+      "avg_duration_seconds": 182.4,
+      "engagement_rate": 68.64
     },
     {
       "url": "/2026/01/04/a-year-with-cursor-how-my-workflow-evolved-from-agent-to-architect/",
@@ -45,15 +45,15 @@
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
-      "views": 1270,
-      "avg_duration_seconds": 130.1,
-      "engagement_rate": 93.78
+      "views": 1272,
+      "avg_duration_seconds": 129.9,
+      "engagement_rate": 93.79
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
-      "views": 1138,
-      "avg_duration_seconds": 299.1,
-      "engagement_rate": 92.01
+      "views": 1142,
+      "avg_duration_seconds": 298.5,
+      "engagement_rate": 92.03
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
@@ -183,15 +183,15 @@
     },
     {
       "url": "/2024/02/20/a-feat-of-strength-mvp-for-ai-apps/",
-      "views": 242,
-      "avg_duration_seconds": 24.9,
-      "engagement_rate": 71.36
+      "views": 244,
+      "avg_duration_seconds": 24.6,
+      "engagement_rate": 71.61
     },
     {
       "url": "/2025/07/15/do-agents-need-their-own-identity/",
-      "views": 219,
-      "avg_duration_seconds": 35.4,
-      "engagement_rate": 85.22
+      "views": 221,
+      "avg_duration_seconds": 35.1,
+      "engagement_rate": 85.34
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-a-beginners-guide/",
@@ -231,9 +231,9 @@
     },
     {
       "url": "/2026/10/16/git-was-built-for-2500-merges-a-day/",
-      "views": 153,
-      "avg_duration_seconds": 106.7,
-      "engagement_rate": 93.95
+      "views": 155,
+      "avg_duration_seconds": 105.0,
+      "engagement_rate": 94.04
     },
     {
       "url": "/2026/08/06/fixing-b2b-commerce-search-in-the-age-of-ai/",
@@ -243,15 +243,15 @@
     },
     {
       "url": "/2026/11/12/oidc-a-eighteen-months-later/",
-      "views": 139,
-      "avg_duration_seconds": 100.9,
-      "engagement_rate": 89.18
+      "views": 141,
+      "avg_duration_seconds": 99.2,
+      "engagement_rate": 89.38
     },
     {
       "url": "/2026/09/30/kaggriculture-autoresearch/",
-      "views": 122,
-      "avg_duration_seconds": 82.2,
-      "engagement_rate": 96.66
+      "views": 124,
+      "avg_duration_seconds": 80.9,
+      "engagement_rate": 96.72
     }
   ]
 }
