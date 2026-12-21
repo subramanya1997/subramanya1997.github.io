@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T01:08:50.085560",
+  "last_updated": "2026-12-21T01:13:17.206848",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -15,9 +15,9 @@
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
-      "views": 2824,
-      "avg_duration_seconds": 319.4,
-      "engagement_rate": 90.64
+      "views": 2826,
+      "avg_duration_seconds": 319.3,
+      "engagement_rate": 90.65
     },
     {
       "url": "/2025/05/21/securing-mcp-with-oidc-and-oidc-a-identity-aware-gateway/",
@@ -33,15 +33,15 @@
     },
     {
       "url": "/2025/12/26/context-graphs-my-thoughts-on-the-trillion-dollar-evolution-of-agentic-memory/",
-      "views": 1924,
-      "avg_duration_seconds": 361.9,
+      "views": 1926,
+      "avg_duration_seconds": 361.5,
       "engagement_rate": 92.44
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
-      "views": 1452,
-      "avg_duration_seconds": 98.2,
-      "engagement_rate": 94.94
+      "views": 1454,
+      "avg_duration_seconds": 98.1,
+      "engagement_rate": 94.95
     },
     {
       "url": "/2025/12/18/agent-skills-the-missing-piece-of-the-enterprise-ai-puzzle/",
@@ -51,9 +51,9 @@
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
-      "views": 1142,
-      "avg_duration_seconds": 298.5,
-      "engagement_rate": 92.03
+      "views": 1145,
+      "avg_duration_seconds": 297.9,
+      "engagement_rate": 92.04
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
@@ -63,9 +63,9 @@
     },
     {
       "url": "/2023/05/02/hybrid-search-for-e-commerce-with-pinecone-and-LLM/",
-      "views": 1008,
-      "avg_duration_seconds": 96.6,
-      "engagement_rate": 55.84
+      "views": 1010,
+      "avg_duration_seconds": 96.4,
+      "engagement_rate": 55.92
     },
     {
       "url": "/2026/02/01/openclaw-and-the-rise-of-user-built-intelligence-a-wake-up-call-for-saas/",
@@ -87,9 +87,9 @@
     },
     {
       "url": "/2025/11/20/the-governance-stack-operationalizing-ai-agent-governance-at-enterprise-scale/",
-      "views": 782,
-      "avg_duration_seconds": 70.8,
-      "engagement_rate": 90.17
+      "views": 784,
+      "avg_duration_seconds": 70.7,
+      "engagement_rate": 90.19
     },
     {
       "url": "/2025/12/01/mcp-enterprise-readiness-how-the-2025-11-25-spec-closes-the-production-gap/",
