@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T01:10:49.564831",
+  "last_updated": "2026-12-23T01:08:54.776270",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -9,9 +9,9 @@
     },
     {
       "url": "/2025/04/28/oidc-a-proposal/",
-      "views": 4019,
-      "avg_duration_seconds": 167.8,
-      "engagement_rate": 64.88
+      "views": 4023,
+      "avg_duration_seconds": 168.2,
+      "engagement_rate": 64.92
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
@@ -39,8 +39,8 @@
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
-      "views": 1454,
-      "avg_duration_seconds": 98.1,
+      "views": 1456,
+      "avg_duration_seconds": 98.0,
       "engagement_rate": 94.95
     },
     {
@@ -63,9 +63,9 @@
     },
     {
       "url": "/2023/05/02/hybrid-search-for-e-commerce-with-pinecone-and-LLM/",
-      "views": 1010,
-      "avg_duration_seconds": 96.4,
-      "engagement_rate": 55.92
+      "views": 1012,
+      "avg_duration_seconds": 96.2,
+      "engagement_rate": 56.01
     },
     {
       "url": "/2026/02/01/openclaw-and-the-rise-of-user-built-intelligence-a-wake-up-call-for-saas/",
@@ -87,15 +87,15 @@
     },
     {
       "url": "/2025/11/20/the-governance-stack-operationalizing-ai-agent-governance-at-enterprise-scale/",
-      "views": 784,
-      "avg_duration_seconds": 70.7,
-      "engagement_rate": 90.19
+      "views": 786,
+      "avg_duration_seconds": 70.5,
+      "engagement_rate": 90.22
     },
     {
       "url": "/2025/12/01/mcp-enterprise-readiness-how-the-2025-11-25-spec-closes-the-production-gap/",
-      "views": 739,
-      "avg_duration_seconds": 121.7,
-      "engagement_rate": 90.82
+      "views": 741,
+      "avg_duration_seconds": 121.4,
+      "engagement_rate": 90.84
     },
     {
       "url": "/2025/12/10/from-boom-to-build-out-the-state-of-enterprise-ai-in-2026/",
@@ -177,9 +177,9 @@
     },
     {
       "url": "/2025/11/17/why-private-registries-are-the-future-of-enterprise-agentic-infrastructure/",
-      "views": 246,
-      "avg_duration_seconds": 148.2,
-      "engagement_rate": 87.26
+      "views": 248,
+      "avg_duration_seconds": 147.3,
+      "engagement_rate": 87.35
     },
     {
       "url": "/2024/02/20/a-feat-of-strength-mvp-for-ai-apps/",
@@ -212,16 +212,16 @@
       "engagement_rate": 89.82
     },
     {
+      "url": "/2023/01/04/demystifying-the-shell-scripting-working-with-files-and-directories/",
+      "views": 174,
+      "avg_duration_seconds": 22.4,
+      "engagement_rate": 88.39
+    },
+    {
       "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
       "views": 174,
       "avg_duration_seconds": 30.8,
       "engagement_rate": 89.26
-    },
-    {
-      "url": "/2023/01/04/demystifying-the-shell-scripting-working-with-files-and-directories/",
-      "views": 172,
-      "avg_duration_seconds": 22.5,
-      "engagement_rate": 88.25
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-advanced-techniques-and-best-practices/",
@@ -243,15 +243,15 @@
     },
     {
       "url": "/2026/11/12/oidc-a-eighteen-months-later/",
-      "views": 143,
-      "avg_duration_seconds": 97.6,
-      "engagement_rate": 89.56
+      "views": 144,
+      "avg_duration_seconds": 96.9,
+      "engagement_rate": 88.66
     },
     {
       "url": "/2026/09/30/kaggriculture-autoresearch/",
-      "views": 124,
-      "avg_duration_seconds": 80.9,
-      "engagement_rate": 96.72
+      "views": 126,
+      "avg_duration_seconds": 79.6,
+      "engagement_rate": 96.77
     }
   ]
 }
