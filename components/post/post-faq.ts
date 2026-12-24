@@ -4,7 +4,6 @@
 // rendered markdown inside <article class="post-content">, and JSX cannot
 // interleave raw HTML with elements without inserting a wrapper node that the
 // CSS would see.
-import { postFaqCss } from "./assets";
 import { escapeText } from "@/lib/html";
 import { stripHtml, stripNewlines } from "@/lib/text";
 
@@ -46,7 +45,6 @@ export function postFaqHtml(canonical: string, items: FaqItem[]): string {
     `  <h2 id="post-faq-title">Quick Answers</h2>\n` +
     `${details}\n` +
     `</section>\n\n` +
-    `<script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n</script>\n\n` +
-    `<style>${postFaqCss()}</style>`
+    `<script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n</script>\n\n`
   );
 }

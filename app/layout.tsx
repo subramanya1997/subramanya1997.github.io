@@ -1,28 +1,29 @@
 // Root layout: <html>/<body> plus the site-wide <head> tags (favicons, fonts,
 // main.css, discovery links). Per-page head tags live in
 // components/site/PageHead.tsx.
-//
-// NOTE: app/globals.css (Tailwind + shadcn) is deliberately NOT imported here.
-// The ported pages are styled by the legacy stylesheets in public/css and
-// public/assets/css, and Tailwind's preflight would reset them. See
-// docs/internal/parity-notes.md.
 import type { Viewport } from "next";
-import { Inter, Newsreader } from "next/font/google";
+import localFont from "next/font/local";
+import "../css/main.css";
+import "@/components/site/Newsletter.css";
+import "@/components/site/Footer.css";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { getSiteConfig } from "@/lib/site-data";
 
-// Self-hosted Inter (replaces the fonts.googleapis.com stylesheet): the woff2
-// files are served same-origin with a preload, and next/font generates a
-// metric-adjusted fallback so the swap doesn't shift layout.
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
+// The same Latin subsets power the website and social cards. Keep production
+// builds independent of external font services, including on a cold CI runner.
+const inter = localFont({
+  src: "./fonts/inter-latin.woff2",
+  weight: "100 900",
   variable: "--font-inter",
 });
 
-const display = Newsreader({ subsets: ["latin"], weight: "500", variable: "--font-display" });
+const display = localFont({
+  src: "./fonts/newsreader-latin.woff2",
+  weight: "500",
+  variable: "--font-display",
+  adjustFontFallback: "Times New Roman",
+});
 
 // Sets <html lang> from ?lang= before paint.
 const LANG_SCRIPT = `
@@ -108,9 +109,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="manifest" href="/assets/favicon/site.webmanifest" />
         <meta name="msapplication-TileColor" content="#555555" />
         <meta name="msapplication-TileImage" content="/assets/favicon/mstile-144x144.png" />
-
-        {/* Custom CSS */}
-        <link rel="stylesheet" href="/css/main.css" precedence="site" />
 
         {/* RSS Feed */}
         <link

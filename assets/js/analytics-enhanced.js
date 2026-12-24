@@ -132,7 +132,6 @@
       );
 
       // Create milestone markers within the article
-      const articleRect = this.articleElement.getBoundingClientRect();
       const articleHeight = this.articleElement.offsetHeight;
 
       milestones.forEach(function(milestone) {
@@ -149,7 +148,6 @@
     },
 
     setupTimeTracking: function() {
-      const self = this;
       const pageTitle = document.title;
       const intervals = [30, 60, 120, 300]; // seconds
 

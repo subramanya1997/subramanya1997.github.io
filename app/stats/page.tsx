@@ -1,5 +1,7 @@
 // Port of stats.md (layout: page, custom_layout: true). The numbers are baked
 // in at build time exactly as Liquid computed them; stats.js only re-formats.
+import "@/app/stats/page.css";
+import bundles from "@/lib/generated/bundles.json";
 import { Fragment } from "react";
 import { linkTitle, longDateTime, rubyRound } from "@/lib/text";
 import { pageMeta } from "@/lib/page-meta";
@@ -13,7 +15,7 @@ const meta = pageMeta({
   description:
     "Readership stats for subramanya.ai - page views, engagement, reading time, and most-read posts.",
   customLayout: true,
-  scripts: ["/assets/js/pages/stats.js"],
+  scripts: [bundles.stats],
 });
 
 /**

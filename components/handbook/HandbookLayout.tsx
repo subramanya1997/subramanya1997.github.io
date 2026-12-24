@@ -10,7 +10,11 @@ import type { PageMeta } from "@/lib/page-meta";
 import { getSiteConfig } from "@/lib/site-data";
 import Lightbox from "@/components/post/Lightbox";
 import Toc from "@/components/post/Toc";
-import { postChromeCss, postLayoutCss } from "@/components/post/assets";
+import bundles from "@/lib/generated/bundles.json";
+import "@/components/post/assets/toc.css";
+import "@/components/post/assets/post-chrome.css";
+import "@/components/post/assets/post-layout.css";
+import "@/css/handbook.css";
 import Newsletter from "@/components/site/Newsletter";
 import SiteShell from "@/components/site/SiteShell";
 import {
@@ -332,7 +336,6 @@ export default function HandbookLayout({
 
             {after}
 
-
             <div className="post-navigation">
               {previous ? (
                 <a className="prev-post" href={previous.url}>
@@ -367,14 +370,7 @@ export default function HandbookLayout({
 
       <Lightbox />
 
-      <script src="/assets/js/post-scripts.js" defer />
-      <style dangerouslySetInnerHTML={{ __html: postChromeCss() }} />
-      <style dangerouslySetInnerHTML={{ __html: postLayoutCss() }} />
-      {/* Shared by all 26 handbook pages, so served as cached files rather
-          than inlined like the post chrome. The stylesheet hoists into <head>
-          after main.css. */}
-      <link rel="stylesheet" href="/css/handbook.css" precedence="handbook" />
-      <script src="/assets/js/handbook.js" defer />
+      <script src={bundles.handbook} defer />
     </SiteShell>
   );
 }

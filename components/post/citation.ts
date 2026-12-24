@@ -1,6 +1,5 @@
 // The BibTeX block at the foot of a post.
 // Emitted as an HTML string for the same reason as post-faq.ts.
-import { citationCss } from "./assets";
 import { escapeText } from "@/lib/html";
 import { stripHtml } from "@/lib/text";
 import { citationId, longMonth } from "@/lib/post-extras";
@@ -22,7 +21,6 @@ export function citationHtml(post: Post, canonical: string): string {
   return (
     `<section class="citation-section" id="citation" aria-label="Cite this post">\n` +
     `  <pre class="citation-bibtex"><code>${escapeText(bibtex)}</code></pre>\n` +
-    `</section>\n\n` +
-    `<style>${citationCss()}</style>`
+    `</section>\n\n`
   );
 }

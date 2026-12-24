@@ -438,7 +438,7 @@
           closed = closed.filter(function(value) { return value !== id; });
           if (!group.open) closed.push(id);
           localStorage.setItem('hb-nav-closed', JSON.stringify(closed));
-        } catch (e) {}
+        } catch {}
       }, true);
       window.addEventListener('resize', fade, { passive: true });
       fade();

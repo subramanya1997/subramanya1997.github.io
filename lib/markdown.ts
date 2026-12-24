@@ -45,6 +45,8 @@ export interface RenderMarkdownOptions {
    * `false` to reproduce that intermediate string.
    */
   linkAttributes?: boolean;
+  /** Only rendered web pages opt in. Feeds and exported article data keep original URLs. */
+  imageSources?: Record<string, string>;
 }
 
 export interface RenderedMarkdown {
@@ -1073,7 +1075,7 @@ function remarkKramdownIal() {
 
       const attrs = parseIal(match[1]);
       const data = (target.data ??= {});
-      data.hProperties = { ...(data.hProperties ?? {}), ...attrs };
+      data.hProperties = { ...data.hProperties, ...attrs };
       node.value = node.value.slice(match[0].length);
     });
   };
@@ -1091,7 +1093,7 @@ function remarkVerbatimUrls() {
       if (!node.url || !/\s/.test(node.url)) return;
       const data = (node.data ??= {});
       const key = node.type === "image" ? "src" : "href";
-      data.hProperties = { [key]: node.url, ...(data.hProperties ?? {}) };
+      data.hProperties = { [key]: node.url, ...data.hProperties };
     });
   };
 }
@@ -1125,7 +1127,7 @@ function remarkCodespanClass() {
   return (tree: MdastRoot) => {
     visit(tree, "inlineCode", (node) => {
       node.data = {
-        ...(node.data ?? {}),
+        ...node.data,
         hProperties: { className: ["language-plaintext", "highlighter-rouge"] },
       };
     });
@@ -1182,7 +1184,7 @@ function rehypeKramdownHeadingIds(collect: TocEntry[]) {
       if (!HEADING_TAGS.has(node.tagName)) return;
       const text = textContent(node);
       const id = (node.properties?.id as string | undefined) || nextId(text);
-      node.properties = { ...(node.properties ?? {}), id };
+      node.properties = { ...node.properties, id };
       collect.push({ id, text, level: Number(node.tagName[1]) });
     });
   };
@@ -1339,10 +1341,10 @@ function localImageDimensions(src: string): { width: number; height: number } | 
   return result;
 }
 
-function rehypeImageDimensions() {
+function rehypeImageDimensions(sources?: Record<string, string>) {
   return (tree: HastRoot) => {
     let index = 0;
-    visit(tree, "element", (node: HastElement) => {
+    visit(tree, "element", (node: HastElement, _, parent) => {
       if (node.tagName !== "img") return;
       const props = (node.properties ??= {});
       const src = typeof props.src === "string" ? props.src : "";
@@ -1357,6 +1359,16 @@ function rehypeImageDimensions() {
       if (props.decoding === undefined) props.decoding = "async";
       // The first image may be the LCP element; keep it eager.
       if (index > 0 && props.loading === undefined) props.loading = "lazy";
+      // Preserve hand-authored art direction and full-resolution lightbox URLs.
+      const picture = parent?.type === "element" && parent.tagName === "picture";
+      if (sources && src.startsWith("/") && !props.srcSet && !picture) {
+        const candidates = sources[src.replaceAll("%20", " ")];
+        if (candidates) {
+          props.srcSet = candidates;
+          const fallback = "(max-width: 840px) calc(100vw - 40px), 800px";
+          props.sizes ??= props.loading === "lazy" ? "auto, " + fallback : fallback;
+        }
+      }
       index += 1;
     });
   };
@@ -1389,7 +1401,7 @@ export async function renderMarkdown(
     .use(rehypeEscapeGt)
     .use(rehypeKramdownOrderedLists)
     .use(rehypeKramdownTableAlign)
-    .use(rehypeImageDimensions)
+    .use(rehypeImageDimensions, options.imageSources)
     .use(options.linkAttributes === false ? noopPlugin : rehypeLinkAttributes)
     .use(rehypeStringify, {
       allowDangerousHtml: true,

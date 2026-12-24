@@ -31,7 +31,7 @@
     try {
       var lang = localStorage.getItem(storageKey);
       return isSupportedLanguage(lang) ? lang : null;
-    } catch (error) {
+    } catch {
       return null;
     }
   }
@@ -153,7 +153,7 @@
       } else {
         localStorage.removeItem(storageKey);
       }
-    } catch (error) {
+    } catch {
       // Ignore storage failures.
     }
   }

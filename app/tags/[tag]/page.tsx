@@ -1,5 +1,6 @@
 // Tag archives (/tags/<slug>/): every post and book carrying the tag, in the
 // order Jekyll's tag-page generator produced.
+import "@/app/tags/page.css";
 import { Fragment } from "react";
 import BookCard from "@/components/cards/BookCard";
 import PostCard from "@/components/cards/PostCard";

@@ -338,7 +338,7 @@
       try {
         await navigator.clipboard.writeText(text);
         this.showSuccess(button);
-      } catch (err) {
+      } catch {
         // Fallback for older browsers
         const textArea = document.createElement('textarea');
         textArea.value = text;
@@ -593,7 +593,7 @@
         const next = element.nextElementSibling;
         if (!next) return false;
         if (allowList && (next.tagName === 'UL' || next.tagName === 'OL')) return true;
-        return next.tagName === 'P' && /^\[?1\]?[.\):]?\s/.test(next.textContent.trim());
+        return next.tagName === 'P' && /^\[?1\]?[.):]?\s/.test(next.textContent.trim());
       };
 
       for (let i = 0; i < allElements.length; i++) {
@@ -622,7 +622,7 @@
 
       while (nextElement) {
         const text = nextElement.textContent.trim();
-        const match = text.match(/^\[?(\d+)\]?[.\):]?\s/);
+        const match = text.match(/^\[?(\d+)\]?[.):]?\s/);
 
         if (match) {
           const num = match[1];
@@ -631,7 +631,7 @@
 
           const refHTML = nextElement.innerHTML;
           nextElement.innerHTML = refHTML.replace(
-            /^(\[(\d+)\]|(\d+)[.\):])/,
+            /^(\[(\d+)\]|(\d+)[.):])/,
             '<span class="ref-number" id="ref-source-$2$3">[$2$3]</span>'
           );
 
@@ -667,7 +667,7 @@
         const nodesToReplace = [];
         let textNode;
 
-        while (textNode = walker.nextNode()) {
+        while ((textNode = walker.nextNode()) !== null) {
           if (citationRegex.test(textNode.nodeValue)) {
             nodesToReplace.push(textNode);
           }
@@ -700,51 +700,36 @@
   // ============================================
   // Comments follow the site theme
   // ============================================
-  // utterances is embedded with a fixed light theme; tell its iframe which
-  // theme the page resolved to, now and whenever the footer switcher changes it.
-  const CommentsTheme = {
+  const Comments = {
     init: function() {
       const section = document.querySelector('.comments-section');
       if (!section) return;
       const root = document.documentElement;
+      const theme = () => root.dataset.theme === 'dark' ? 'github-dark' : 'github-light';
 
-      const send = function() {
-        const frame = section.querySelector('iframe.utterances-frame');
-        if (!frame || !frame.contentWindow) return;
-        const theme = root.getAttribute('data-theme') === 'dark' ? 'github-dark' : 'github-light';
-        frame.contentWindow.postMessage({ type: 'set-theme', theme: theme }, 'https://utteranc.es');
-      };
-
-      const watchFrame = function() {
-        const frame = section.querySelector('iframe.utterances-frame');
-        if (!frame) return false;
-        frame.addEventListener('load', send);
-        send();
-        return true;
-      };
-
-      if (!watchFrame()) {
-        const added = new MutationObserver(function() {
-          if (watchFrame()) added.disconnect();
-        });
-        added.observe(section, { childList: true, subtree: true });
+      function embed() {
+        const script = document.createElement('script');
+        script.src = 'https://utteranc.es/client.js';
+        script.crossOrigin = 'anonymous';
+        script.setAttribute('repo', section.dataset.repo);
+        script.setAttribute('issue-term', 'pathname');
+        script.setAttribute('theme', theme());
+        // The iframe can finish loading after the reader has changed theme.
+        function sync() {
+          const frame = section.querySelector('iframe.utterances-frame');
+          frame?.contentWindow?.postMessage({ type: 'set-theme', theme: theme() }, 'https://utteranc.es');
+        }
+        section.addEventListener('load', sync, true);
+        new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+        section.appendChild(script);
       }
 
-      new MutationObserver(send).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
-    }
-  };
-
-  // ============================================
-  // Lazy Loading Images
-  // ============================================
-
-  const LazyImages = {
-    init: function() {
-      document.querySelectorAll('.post-content img').forEach(function(img) {
-        if (!img.hasAttribute('loading')) {
-          img.setAttribute('loading', 'lazy');
-        }
-      });
+      const observer = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        embed();
+      }, { rootMargin: '900px' });
+      observer.observe(section);
     }
   };
 
@@ -753,14 +738,13 @@
   // ============================================
 
   function init() {
-    LazyImages.init();
     ReadingProgress.init();
     Lightbox.init();
     CopyCode.init();
     CopyPage.init();
     References.init();
 
-    CommentsTheme.init();
+    Comments.init();
 
     // A translation replaces the article markup; tag its references too.
     document.addEventListener('i18n:contentUpdated', function() {

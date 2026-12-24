@@ -18,6 +18,7 @@ import { getSiteConfig } from "@/lib/site-data";
 import PostLayout from "@/components/post/PostLayout";
 import type { FaqItem } from "@/components/post/post-faq";
 import { getAllPosts, getPost } from "@/lib/content";
+import imageSources from "@/lib/generated/images.json";
 import { renderMarkdown } from "@/lib/markdown";
 
 export function generateStaticParams() {
@@ -39,7 +40,7 @@ export default async function PostPage({
   if (!post) notFound();
 
   const site = getSiteConfig();
-  const { html } = await renderMarkdown(post.content);
+  const { html } = await renderMarkdown(post.content, { imageSources });
   const fm = post.frontmatter;
 
   // `head.html`'s twitter:data1 reads `page.content`, which Jekyll set to the

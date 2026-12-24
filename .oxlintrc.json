@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["eslint", "typescript", "react", "nextjs", "unicorn", "oxc"],
+  "categories": { "correctness": "error" },
+  "ignorePatterns": ["public/**", ".next/**", "out/**", "next-env.d.ts", "_site/**", ".claude/**"],
+  "rules": {
+    "nextjs/no-html-link-for-pages": "off",
+    "nextjs/no-img-element": "off",
+    "nextjs/no-css-tags": "off",
+    "react/rules-of-hooks": "error",
+    "react/exhaustive-deps": "error",
+    "typescript/no-explicit-any": "error"
+  }
+}

@@ -1,6 +1,15 @@
 // Blog post layout, rendered inside SiteShell.
 // The newsletter card comes from SiteShell's right column, like every page.
-import { postChromeCss, postLayoutCss } from "./assets";
+import bundles from "@/lib/generated/bundles.json";
+import "@/components/post/assets/toc.css";
+import "@/components/post/assets/post-chrome.css";
+import "@/components/post/assets/post-layout.css";
+import "@/components/post/assets/citation.css";
+import "@/components/post/assets/post-faq.css";
+import "@/components/post/assets/language-switcher.css";
+import "@/components/post/assets/related-posts.css";
+import "@/components/post/assets/translation-toast.css";
+import "@/components/post/assets/mermaid.css";
 import { linkTitle, stripHtml, stripNewlines } from "@/lib/text";
 import type { PageMeta } from "@/lib/page-meta";
 import {
@@ -22,11 +31,6 @@ import RelatedPosts from "./RelatedPosts";
 import Toc from "./Toc";
 import TranslationToast from "./TranslationToast";
 import { mobileShareLinksHtml } from "./social-share";
-
-const UTTERANCES =
-  '<script src="https://utteranc.es/client.js" ' +
-  'repo="subramanya1997/subramanya1997.github.io" ' +
-  'issue-term="pathname" theme="github-light" crossorigin="anonymous" async>\n</script>';
 
 const MATHJAX_SCRIPT =
   '<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>';
@@ -249,15 +253,8 @@ export default function PostLayout({
             ) : null}
           </div>
 
-          {/*
-            Comments Section — utterances injects its iframe next to its own
-            <script>, and React 19 hoists `async` scripts into <head>, so the
-            tag is emitted as raw markup to keep it inside this container.
-          */}
-          <div
-            className="comments-section"
-            dangerouslySetInnerHTML={{ __html: `\n      ${UTTERANCES}\n    ` }}
-          />
+          {/* The comments client loads when the reader approaches the thread. */}
+          <div className="comments-section" data-repo="subramanya1997/subramanya1997.github.io" />
         </div>
       </div>
 
@@ -279,23 +276,16 @@ export default function PostLayout({
       </div>
 
       {/* Optimized Post Scripts (external file with debounced scroll handlers) */}
-      <script src="/assets/js/post-scripts.js" defer />
-
-      <style dangerouslySetInnerHTML={{ __html: postChromeCss() }} />
+      <script src={bundles.article} defer />
 
       {/* Structured Data for the post. */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd, null, 2) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
-
-      <style dangerouslySetInnerHTML={{ __html: postLayoutCss() }} />
 
       {/* Translation Toast */}
       <TranslationToast />
-
-      {/* i18n Script for Translation Support */}
-      <script src="/assets/js/i18n.js" defer />
     </SiteShell>
   );
 }

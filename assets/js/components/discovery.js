@@ -190,6 +190,9 @@
         }
 
         return response.json();
+      }).catch(function(error) {
+        indexPromise = null;
+        throw error;
       });
     }
 

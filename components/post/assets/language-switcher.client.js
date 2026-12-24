@@ -30,7 +30,7 @@
     const storedLang = localStorage.getItem('preferredLanguage');
     if (storedLang && languages[storedLang]) return storedLang;
     
-    return '__DEFAULT_LANG__';
+    return document.documentElement.dataset.defaultLang;
   }
   
   // Update visual state

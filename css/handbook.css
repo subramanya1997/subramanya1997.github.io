@@ -380,8 +380,8 @@ details[open] > .hb-nav-summary .hb-nav-chevron {
   font: inherit;
   font-size: var(--text-sm);
   color: var(--ink);
-  background: var(--surface-sunken);
-  border: 1px solid transparent;
+  background: var(--field);
+  border: 1px solid var(--field-border);
   border-radius: var(--radius-md);
   outline: none;
   transition: border-color var(--duration-fast) var(--ease),
@@ -396,7 +396,7 @@ details[open] > .hb-nav-summary .hb-nav-chevron {
 }
 
 .hb-search-input:hover {
-  border-color: var(--line);
+  border-color: var(--ink-muted);
 }
 
 .hb-search-input:focus {

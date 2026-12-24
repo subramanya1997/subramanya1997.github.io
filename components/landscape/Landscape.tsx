@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { createLandscape, cities, landscapes, type City } from "./scenes";
 
 const allScenes = [landscapes[0], ...cities, ...landscapes.slice(1)];
@@ -14,6 +14,8 @@ export default function Landscape({ skyline }: { skyline?: City }) {
   const current = scenes[(Math.max(0, first) + scene) % scenes.length];
   const [playing, setPlaying] = useState(false);
   const elapsed = useRef(0);
+  const render = useRef<(time: number) => void>(() => {});
+  const advance = useEffectEvent(() => change(1));
 
   useEffect(() => {
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
@@ -26,7 +28,25 @@ export default function Landscape({ skyline }: { skyline?: City }) {
   useEffect(() => {
     const element = canvas.current!;
     const root = document.documentElement;
-    let draw = createLandscape(element, current.id);
+    function rebuild() {
+      render.current = createLandscape(element, current.id);
+      render.current(elapsed.current);
+    }
+    rebuild();
+    const theme = new MutationObserver(() => {
+      previous.current?.getAnimations().forEach((animation) => animation.cancel());
+      rebuild();
+    });
+    theme.observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+    return () => theme.disconnect();
+  }, [current]);
+
+  // Pausing keeps the expensive terrain layer. Only visible playback counts
+  // towards the next scene, and manual navigation restarts the 12s interval.
+  useEffect(() => {
+    if (!playing) return;
+    const element = canvas.current!;
+    const start = elapsed.current;
     let timer: number | undefined;
     let visible = false;
     let last = 0;
@@ -35,34 +55,31 @@ export default function Landscape({ skyline }: { skyline?: City }) {
       const now = performance.now();
       elapsed.current += Math.min((now - last) / 1000, 0.15);
       last = now;
-      draw(elapsed.current);
+      if (elapsed.current - start >= 12) {
+        window.clearInterval(timer);
+        advance();
+      } else {
+        render.current(elapsed.current);
+      }
     }
 
     function sync() {
       window.clearInterval(timer);
-      if (playing && visible && !document.hidden) {
+      if (visible && !document.hidden) {
         last = performance.now();
         timer = window.setInterval(tick, 1000 / 12);
       }
     }
 
-    draw(elapsed.current);
     const intersection = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
       sync();
     });
     intersection.observe(element);
-    const theme = new MutationObserver(() => {
-      previous.current?.getAnimations().forEach((animation) => animation.cancel());
-      draw = createLandscape(element, current.id);
-      draw(elapsed.current);
-    });
-    theme.observe(root, { attributes: true, attributeFilter: ["data-theme"] });
     document.addEventListener("visibilitychange", sync);
     return () => {
       window.clearInterval(timer);
       intersection.disconnect();
-      theme.disconnect();
       document.removeEventListener("visibilitychange", sync);
     };
   }, [current, playing]);
@@ -104,7 +121,7 @@ export default function Landscape({ skyline }: { skyline?: City }) {
             <path d="m10 3-5 5 5 5" />
           </svg>
         </button>
-        <span aria-live="polite">{current.name}</span>
+        <span aria-live={playing ? "off" : "polite"}>{current.name}</span>
         <button type="button" onClick={() => change(1)} aria-label="Next landscape">
           <svg viewBox="0 0 16 16" aria-hidden="true">
             <path d="m6 3 5 5-5 5" />

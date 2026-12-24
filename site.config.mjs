@@ -51,7 +51,7 @@ export const site = {
   baseurl: "",
   url: "https://subramanya.ai",
   default_social_image: "/assets/images/og/default.png",
-  social_image_version: 20260619,
+  social_image_version: 20261224,
 
   // Internationalization (i18n)
   default_lang: "en",

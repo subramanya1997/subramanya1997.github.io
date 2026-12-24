@@ -62,7 +62,9 @@
       });
     }
 
+    var renderId = 0;
     async function render(state) {
+      var id = ++renderId;
       input.value = state.query;
       kindInput.value = state.kind;
       setActiveFilter(state.kind);
@@ -72,7 +74,11 @@
       }
 
       try {
-        var items = await window.ContentDiscovery.loadIndex();
+        var recent = document.getElementById("recent-results");
+        var items = !state.query && !state.kind && recent
+          ? JSON.parse(recent.textContent)
+          : await window.ContentDiscovery.loadIndex();
+        if (id !== renderId) return;
         var matches = state.query
           ? window.ContentDiscovery.searchItems(items, state.query, state.kind)
           : window.ContentDiscovery.getRecentItems(items, state.kind, 8);
@@ -99,7 +105,8 @@
         if (window.SiteLanguage) {
           window.SiteLanguage.apply(results);
         }
-      } catch (error) {
+      } catch {
+        if (id !== renderId) return;
         status.textContent = "Search is temporarily unavailable.";
         results.innerHTML = window.ContentDiscovery.renderEmptyState({
           title: "Search index unavailable",

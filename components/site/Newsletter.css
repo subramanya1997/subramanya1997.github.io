@@ -1,0 +1,110 @@
+/* Compact card for the side rails: left-aligned, stacked field + button. */
+.newsletter-card {
+  padding: 16px;
+  border: 1px solid var(--line, rgba(0,0,0,0.08));
+  border-radius: 12px;
+  background: var(--surface, #fff);
+}
+
+.newsletter-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary, #111);
+  margin: 0 0 4px;
+}
+
+.newsletter-tagline {
+  font-size: 13px;
+  color: var(--text-secondary, #555);
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+
+.newsletter-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.newsletter-email {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  font: 400 14px var(--font-sans);
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: var(--field);
+  color: var(--ink, #111);
+  transition: border-color 0.2s ease;
+}
+
+.newsletter-email:focus {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.newsletter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  font: 600 14px var(--font-sans);
+  color: var(--paper, #fff);
+  background: var(--ink, #111);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  white-space: nowrap;
+}
+
+.newsletter-btn:hover {
+  opacity: 0.85;
+}
+
+.newsletter-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-loading {
+  display: inline-flex;
+  align-items: center;
+  animation: nl-spin 1s linear infinite;
+}
+
+@keyframes nl-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.newsletter-privacy {
+  font-size: 11px;
+  color: var(--ink-muted);
+  margin: 8px 0 0;
+}
+
+.newsletter-success {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background: var(--surface-sunken, #f9f9f9);
+  border-radius: 8px;
+  color: var(--success, #16a34a);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.newsletter-success p {
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  .newsletter-email { font-size: 16px; }
+}

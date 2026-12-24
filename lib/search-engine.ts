@@ -253,9 +253,9 @@ export function search(engine: Engine, rawQuery: string): SearchResponse {
 
   for (const prepared of engine.docs) {
     const { doc, sections } = prepared;
-    const sectionScores = new Array<number>(sections.length).fill(0);
-    const sectionCover = new Array<number>(sections.length).fill(0);
-    const headingMatch = new Array<boolean>(sections.length).fill(false);
+    const sectionScores = new Float64Array(sections.length);
+    const sectionCover = new Uint32Array(sections.length);
+    const headingMatch = sections.map(() => false);
     let metaScore = 0;
     let bodyScore = 0;
     let bestSection = -1;

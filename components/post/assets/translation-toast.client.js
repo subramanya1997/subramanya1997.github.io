@@ -75,7 +75,7 @@
       }
       
       return true;
-    } catch (e) {
+    } catch {
       return false;
     }
   }
@@ -88,7 +88,7 @@
       localStorage.setItem(DISMISS_MEMORY_KEY, JSON.stringify({
         timestamp: Date.now()
       }));
-    } catch (e) {
+    } catch {
       // localStorage might be disabled
     }
   }
@@ -101,7 +101,7 @@
     if (wasRecentlyDismissed() || isVisible) return;
     
     // Don't show for default language (English)
-    if (langCode === '__DEFAULT_LANG__') return;
+    if (langCode === document.documentElement.dataset.defaultLang) return;
     
     // Update message based on language
     const messages = toastMessages[langCode] || toastMessages.en;
@@ -115,7 +115,7 @@
       e.preventDefault();
       hideToast();
       document.dispatchEvent(new CustomEvent('i18n:languageChange', { 
-        detail: { lang: '__DEFAULT_LANG__' } 
+        detail: { lang: document.documentElement.dataset.defaultLang }
       }));
     };
     

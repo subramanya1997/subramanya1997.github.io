@@ -1,6 +1,8 @@
 // Loop detail pages: one per content/loops document, at /awesome-loops/<slug>/.
 //
 // `<body class="loop-shell">` comes from SiteShell's bodyClass prop.
+import "@/app/awesome-loops/page.css";
+import bundles from "@/lib/generated/bundles.json";
 import { notFound } from "next/navigation";
 import { linkTitle } from "@/lib/text";
 import { pageMeta } from "@/lib/page-meta";
@@ -56,7 +58,7 @@ export default async function LoopPage({ params }: { params: Promise<{ slug: str
     url: loop.url,
     description: loop.excerpt,
     image: loopSocialImage(loop.slug),
-    scripts: ["/assets/js/pages/loop-marketplace.js"],
+    scripts: [bundles.loop],
   });
 
   const metaTags = [

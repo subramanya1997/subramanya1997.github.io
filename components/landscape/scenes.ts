@@ -145,14 +145,25 @@ export function createLandscape(canvas: HTMLCanvasElement, scene: Scene) {
     ridge([[63,29],[81,24],[91,22],[96,17],[101,17],[104,24],[120,25]], 0.76);
   }
 
-  function sky(t: number) {
-    const height = Math.floor(radius / aspect);
-    for (let y = -height; y <= height; y++) {
-      const w = Math.floor(Math.sqrt(radius ** 2 - (y * aspect) ** 2));
-      for (let x = -w; x <= w; x++) {
-        type(sunX + x, sunY + y, y > 1 && y % 2 === 0 ? "=" : "@", 1, sun);
-      }
+  // Keep the sun behind both clouds and terrain without re-typesetting
+  // hundreds of glyphs per frame. Its cache is only the size of the disc.
+  const disc = document.createElement("canvas");
+  const height = Math.floor(radius / aspect);
+  disc.width = (radius * 2 + 1) * 10;
+  disc.height = (height * 2 + 1) * 16;
+  pen = disc.getContext("2d")!;
+  pen.font = still.font;
+  pen.textBaseline = "middle";
+  for (let y = -height; y <= height; y++) {
+    const w = Math.floor(Math.sqrt(radius ** 2 - (y * aspect) ** 2));
+    for (let x = -w; x <= w; x++) {
+      type(radius + x, height + y, y > 1 && y % 2 === 0 ? "=" : "@", 1, sun);
     }
+  }
+
+  function sky(t: number) {
+    pen.globalAlpha = 1;
+    pen.drawImage(disc, (sunX - radius) * 10, (sunY - height) * 16);
     for (let i = 0; i < 9; i++) {
       const x = ((i * 37 + 9 + t * (1.3 + i / 8)) % (cols + 30)) - 18;
       const y = 2 + ((i * 5 + 3) % 13);
@@ -195,19 +206,35 @@ export function createLandscape(canvas: HTMLCanvasElement, scene: Scene) {
     }
   }
 
+  // Paint short runs of water at a time. A separate run for the reflection
+  // lets its edge move independently without switching colour at every cell.
+  const water = !["desert", "blr", "mys"].includes(scene);
+  const step = 8;
+  const waves = water ? Array.from({ length: rows - shore - 1 }, (_, i) => {
+    const y = shore + i + 1;
+    const depth = y - shore;
+    const noise = Float32Array.from({ length: cols }, (_, x) => grain(x, y));
+    return { y, noise, phase: 18 * grain(1, y), fade: 1 - (depth / 17) ** 2, width: 13 - depth / 2 };
+  }) : [];
+
   function ripples(t: number) {
-    for (let y = shore + 1; y < rows; y++) {
-      const depth = y - shore;
-      const fade = 1 - (depth / 17) ** 2;
-      for (let x = 0; x < cols; x++) {
-        const wave = Math.sin(x * 0.36 + t * 1.7 + 18 * grain(1, y));
-        const r = grain(x, y);
-        const reflection = Math.abs(x - sunX + wave * 4) < (13 - depth / 2) * (0.5 + r);
-        const edge = Math.abs(x - cols / 2) / (cols / 2);
-        const strength = reflection ? 1 : 0.27 + edge ** 3 * 0.78;
-        if (r + wave * 0.3 < 0.52 - strength * 0.26) continue;
-        const glyph = wave > 0.48 ? "=" : r > 0.58 ? "-" : "~";
-        type(x, y, glyph, strength * fade, reflection ? sun : ink);
+    for (const { y, noise, phase, fade, width } of waves) {
+      for (let start = 0; start < cols; start += step) {
+        const edge = Math.abs(start + step / 2 - cols / 2) / (cols / 2);
+        const strength = 0.27 + edge ** 3 * 0.78;
+        let line = "";
+        let light = "";
+        for (let x = start; x < start + step; x++) {
+          const wave = Math.sin(x * 0.36 + t * 1.7 + phase);
+          const r = noise[x];
+          const reflect = Math.abs(x - sunX + wave * 4) < width * (0.5 + r);
+          const visible = r + wave * 0.3 >= 0.52 - (reflect ? 1 : strength) * 0.26;
+          const glyph = wave > 0.48 ? "=" : r > 0.58 ? "-" : "~";
+          line += visible && !reflect ? glyph : " ";
+          light += visible && reflect ? glyph : " ";
+        }
+        if (line.trim()) type(start, y, line, strength * fade);
+        if (light.trim()) type(start, y, light, fade, sun);
       }
     }
   }
@@ -247,7 +274,7 @@ export function createLandscape(canvas: HTMLCanvasElement, scene: Scene) {
     pen = ctx;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     sky(t);
-    if (scene !== "desert" && scene !== "blr" && scene !== "mys") ripples(t);
+    if (water) ripples(t);
     ctx.globalAlpha = 1;
     ctx.drawImage(layer, 0, 0);
     if (isCity) cityMotion(scene, grid, t);

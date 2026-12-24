@@ -1,4 +1,4 @@
-// Google Analytics tags plus the enhanced-analytics script. Emitted on every
+// Google Analytics tags (enhanced events are in site.client.js). Emitted on every
 // build (there is no production-only guard).
 import { getSiteConfig } from "@/lib/site-data";
 import type { PageMeta } from "@/lib/page-meta";
@@ -44,9 +44,8 @@ ${pageView}`;
 
   return (
     <>
-      <script async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`} />
+      <script async fetchPriority="low" src={`https://www.googletagmanager.com/gtag/js?id=${ga}`} />
       <script dangerouslySetInnerHTML={{ __html: inline }} />
-      <script src="/assets/js/analytics-enhanced.js" defer />
       {is404 ? (
         <script
           dangerouslySetInnerHTML={{

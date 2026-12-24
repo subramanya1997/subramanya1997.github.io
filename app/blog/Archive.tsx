@@ -1,12 +1,18 @@
 "use client";
 
-import { useSyncExternalStore, type ReactNode } from "react";
+import { useSyncExternalStore } from "react";
 
 interface Entry {
   url: string;
   year: string;
   tags: string[];
-  content: ReactNode;
+  title: string;
+  excerpt?: string;
+  date: string;
+  dateLabel: string;
+  time: string;
+  views?: string;
+  tagSlugs: string[];
 }
 
 // Keep the complete list in the static HTML. The URL restores filters after
@@ -113,7 +119,41 @@ export default function Archive({ entries }: { entries: Entry[] }) {
       )}
       <ul className={compact ? "compact" : undefined}>
         {results.map((entry) => (
-          <li key={entry.url}>{entry.content}</li>
+          <li key={entry.url}>
+            <div className="archive-date">
+              <time dateTime={entry.date}>{entry.dateLabel}</time>
+              <span>{entry.time} read</span>
+              {entry.views && <span>{entry.views} views</span>}
+            </div>
+            <div className="archive-copy">
+              <h2>
+                <a href={entry.url} data-preserve-lang="">
+                  {entry.title}
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 20 20"
+                    width="21"
+                    height="21"
+                    stroke="currentColor"
+                    fill="none"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M4 16 16 4M5 4h11v11" />
+                  </svg>
+                </a>
+              </h2>
+              <p>{entry.excerpt}</p>
+              <div className="archive-tags">
+                {entry.tags.map((tag, i) => (
+                  <a key={tag} href={`/tags/${entry.tagSlugs[i]}/#posts`} data-preserve-lang="">
+                    {tag}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </li>
         ))}
       </ul>
     </section>

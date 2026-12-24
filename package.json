@@ -3,43 +3,45 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "node scripts/next/sync-public.mjs && bun scripts/next/build-search-index.ts",
+    "predev": "bun run prepare:site",
     "dev": "next dev",
-    "build": "node scripts/next/sync-public.mjs && bun scripts/next/build-search-index.ts && next build",
+    "build": "bun run prepare:site && next build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "oxlint --deny-warnings",
     "parity": "node scripts/parity/diff-manifests.mjs scripts/parity/manifest.json out",
-    "build:export": "node scripts/next/sync-public.mjs && bun scripts/next/build-search-index.ts && EXPORT_PARITY=1 next build"
+    "build:export": "bun run prepare:site && EXPORT_PARITY=1 next build",
+    "social:cards": "bun scripts/next/social-cards.mjs",
+    "typecheck": "tsc --noEmit",
+    "prepare:site": "node scripts/next/sync-public.mjs && bun scripts/next/build-assets.mjs && node scripts/next/build-images.mjs && bun scripts/next/build-search-index.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
+    "@vercel/speed-insights": "^2.1.1",
     "gray-matter": "^4.0.3",
-    "image-size": "^2.0.2",
-    "js-yaml": "^4.1.0",
-    "next": "16.3.2",
-    "react": "19.2.8",
-    "react-dom": "19.2.8",
+    "image-size": "^2.4.0",
+    "js-yaml": "^4.3.3",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "rehype-raw": "^7.0.0",
-    "rehype-stringify": "^10.0.0",
-    "remark-gfm": "^4.0.0",
+    "rehype-stringify": "^10.0.1",
+    "remark-gfm": "^4.0.1",
     "remark-parse": "^11.0.0",
-    "remark-rehype": "^11.1.0",
-    "unified": "^11.0.0",
-    "unist-util-visit": "^5.0.0"
+    "remark-rehype": "^11.1.2",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.2.0"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.3.2",
-    "typescript": "^5",
-    "@types/js-yaml": "^4.0.9"
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "oxlint": "1.99.0",
+    "sharp": "0.35.6",
+    "typescript": "^5.9.3"
   },
-  "packageManager": "bun@1.3.13",
+  "packageManager": "bun@1.5.0",
   "trustedDependencies": [
-    "sharp",
-    "unrs-resolver"
+    "sharp"
   ]
 }

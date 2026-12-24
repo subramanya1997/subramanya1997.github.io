@@ -2,6 +2,8 @@
 // (layout: page, custom_layout: true).
 //
 // `<body class="loop-shell">` comes from SiteShell's bodyClass prop.
+import "@/app/awesome-loops/page.css";
+import bundles from "@/lib/generated/bundles.json";
 import { stripHtml } from "@/lib/text";
 import { pageMeta } from "@/lib/page-meta";
 import { sortedLoops, type Loop } from "@/components/loops/loop-data";
@@ -16,7 +18,7 @@ const meta = pageMeta({
   description: "Automation loops for Claude, Cursor, and Codex.",
   image: "/assets/images/og/awesome-loops.png",
   customLayout: true,
-  scripts: ["/assets/js/pages/loop-marketplace.js"],
+  scripts: [bundles.loop],
 });
 
 /**

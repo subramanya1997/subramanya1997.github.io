@@ -27,6 +27,8 @@
   width: 90vw;
   height: 90vh;
   max-height: none;
+  max-width: none;
+  margin: 0;
   overflow: auto;
   background: var(--surface);
   z-index: 1001;
@@ -36,6 +38,8 @@
 }
 
 /* Ensure SVG scales nicely inside container */
+.mermaid-container.zoomed svg { max-width: none !important; }
+
 .mermaid-container svg {
   width: 100%;
   height: auto;

@@ -1,0 +1,97 @@
+.site-footer .header-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-quote {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  white-space: nowrap;
+}
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer-nav a {
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-nav a:hover {
+  color: var(--text-primary);
+}
+
+.social-icon-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  transition: all 0.2s ease;
+}
+
+.social-icon-link:hover {
+  color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+.copyright {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  margin: 0;
+}
+
+.theme-switch {
+  margin-top: 16px;
+}
+
+@media screen and (max-width: 600px) {
+  .site-footer .header-wrap {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+  }
+
+  .footer-left {
+    align-items: center;
+  }
+
+  .footer-right {
+    text-align: center;
+  }
+
+  .footer-quote {
+    margin-left: 0;
+    margin-right: 0;
+    /* The quote is nowrap on desktop; on narrow screens it must wrap or it
+       forces horizontal scroll (overflowed at 320px viewports). */
+    white-space: normal;
+  }
+}

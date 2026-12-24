@@ -1,6 +1,7 @@
 // Build-time rendering for the UMass handbook. The source model (SUMMARY.md,
 // page metadata, markdown prep) lives in lib/handbook-source.mjs so the
 // prebuild script can share it; this adds HTML rendering and the search index.
+import imageSources from "@/lib/generated/images.json";
 import { renderMarkdown } from "@/lib/markdown";
 import {
   handbookChapters,
@@ -95,7 +96,7 @@ export async function renderHandbookPage(page: HandbookPage): Promise<RenderedHa
   if (cached) return cached;
 
   const { heading, body } = prepareHandbookMarkdown(page);
-  const { html, headings } = await renderMarkdown(body);
+  const { html, headings } = await renderMarkdown(body, { imageSources });
   const text = htmlToText(html);
   const rendered: RenderedHandbookPage = {
     heading,

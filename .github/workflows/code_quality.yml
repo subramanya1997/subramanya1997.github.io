@@ -16,12 +16,23 @@ jobs:
 
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
 
       - name: Install dependencies
         run: bun install --frozen-lockfile
 
+      - name: Lint
+        run: bun run lint
+
       - name: Build site (standard deployment build)
         run: bun run build
+
+      - name: Typecheck
+        run: bun run typecheck
+
+      - name: Check generated assets and homepage size
+        run: node scripts/next/check-assets.mjs
 
       - name: Build static export (parity harness input)
         run: bun run build:export

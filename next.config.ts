@@ -60,6 +60,11 @@ const nextConfig: NextConfig = {
         async headers() {
           return [
             {
+              // Only content-addressed files generated at build time.
+              source: "/built/:path*",
+              headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+            },
+            {
               // RFC 8288 web linking + cache-variance for the Accept-based
               // markdown negotiation above.
               source: "/",

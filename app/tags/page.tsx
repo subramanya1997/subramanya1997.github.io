@@ -1,5 +1,6 @@
 // The tag directory (/tags/). Individual tag archives (/tags/<slug>/) are
 // app/tags/[tag]/.
+import "@/app/tags/page.css";
 import { linkTitle } from "@/lib/text";
 import { pageMeta } from "@/lib/page-meta";
 import { getTagArchives } from "@/lib/site-data";

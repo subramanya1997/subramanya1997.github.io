@@ -180,7 +180,7 @@
       // - /blog/2026/01/01/post-title/ or /blog/post-title/
       // - /2026/01/01/post-title/ (direct date-based URLs)
       // - /post-title/ (simple URLs)
-      const match = path.match(/(?:\/blog)?\/(?:\d{4}\/\d{2}\/\d{2}\/)?([^\/]+)\/?$/);
+      const match = path.match(/(?:\/blog)?\/(?:\d{4}\/\d{2}\/\d{2}\/)?([^/]+)\/?$/);
       
       if (match && match[1]) {
         return match[1];
@@ -253,7 +253,7 @@
         }
         
         return null;
-      } catch (e) {
+      } catch {
         return null;
       }
     },

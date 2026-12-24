@@ -124,7 +124,7 @@ export default function StructuredData({ meta }: { meta: PageMeta }) {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(buildStructuredData(meta), null, 2) }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(buildStructuredData(meta)) }}
     />
   );
 }

@@ -11,6 +11,7 @@ import Archive from "./Archive";
 const meta = pageMeta({
   title: "Blog",
   url: "/blog/",
+  image: "/assets/images/og/blog.png",
   description: "Essays by Subramanya N on AI agent identity, security, and infrastructure.",
   customLayout: true,
 });
@@ -32,43 +33,13 @@ export default async function BlogIndex() {
       return {
         year: post.year,
         tags,
-        content: (
-          <>
-            <div className="archive-date">
-              <time dateTime={isoDate(post.date)}>{dateFormat.format(post.date)}</time>
-              <span>{time} read</span>
-              {views !== undefined && <span>{views.toLocaleString("en-US")} views</span>}
-            </div>
-            <div className="archive-copy">
-              <h2>
-                <a href={post.url} data-preserve-lang="">
-                  {title}
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 20 20"
-                    width="21"
-                    height="21"
-                    stroke="currentColor"
-                    fill="none"
-                    strokeWidth="1.5"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M4 16 16 4M5 4h11v11" />
-                  </svg>
-                </a>
-              </h2>
-              <p>{excerpt}</p>
-              <div className="archive-tags">
-                {tags.map((tag) => (
-                  <a key={tag} href={`/tags/${slugifyTag(tag)}/#posts`} data-preserve-lang="">
-                    {tag}
-                  </a>
-                ))}
-              </div>
-            </div>
-          </>
-        ),
+        title,
+        excerpt,
+        date: isoDate(post.date),
+        dateLabel: dateFormat.format(post.date),
+        time,
+        views: views?.toLocaleString("en-US"),
+        tagSlugs: tags.map(slugifyTag),
         url: post.url,
       };
     }),

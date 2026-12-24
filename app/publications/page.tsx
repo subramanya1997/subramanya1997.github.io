@@ -12,6 +12,7 @@ import { getAllBooks } from "@/lib/content";
 const meta = pageMeta({
   title: "Publications",
   url: "/publications/",
+  image: "/assets/images/og/publications.png",
   description:
     "Papers, standards proposals, talks, and books by Subramanya N on agentic AI identity, authorization, and security.",
   customLayout: true,

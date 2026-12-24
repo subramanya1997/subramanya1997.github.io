@@ -371,5 +371,7 @@
   document.addEventListener("focusin", warm);
 
   // bfcache: never come back to a page with the palette still open.
-  window.addEventListener("pageshow", function() { close(false); });
+  window.addEventListener("pageshow", function(event) {
+    if (event.persisted) close(false);
+  });
 })();
