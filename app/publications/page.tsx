@@ -5,6 +5,7 @@ import { Fragment } from "react";
 import { applyLinkAttributes, linkTitle } from "@/lib/text";
 import { pageMeta } from "@/lib/page-meta";
 import { getAbout, getSiteConfig } from "@/lib/site-data";
+import Landscape from "@/components/landscape/Landscape";
 import PageLayout from "@/components/site/PageLayout";
 import { getAllBooks } from "@/lib/content";
 
@@ -54,6 +55,10 @@ export default function Publications() {
   return (
     <PageLayout meta={meta}>
       <div className="blog-container">
+        <header className="index-header city-heading">
+          <h1>{meta.title}<span aria-hidden="true">.</span></h1>
+          <Landscape skyline="mys" />
+        </header>
         <div className="blog-posts">
           {entries.map((entry, index) => {
             const linkProps = entry.external
@@ -61,7 +66,7 @@ export default function Publications() {
               : {};
             return (
               <Fragment key={entry.url || entry.title}>
-                <article className="blog-post">
+                <div className="blog-post">
                   <div className="post-meta">
                     <span className="post-date">{`${entry.year} · ${entry.venue}`}</span>
                   </div>
@@ -100,7 +105,7 @@ export default function Publications() {
                       <polyline points="12 5 19 12 12 19"></polyline>
                     </svg>
                   </a> : null}
-                </article>
+                </div>
 
                 {index < entries.length - 1 ? <hr className="post-divider" /> : null}
               </Fragment>

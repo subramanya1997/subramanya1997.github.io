@@ -44,7 +44,7 @@ const BACK_TO_TOP_SCRIPT = `
         document.addEventListener('click', function(event) {
           const button = event.target.closest && event.target.closest('#back-to-top');
           if (!button) return;
-          window.scrollTo({ top: 0, behavior: 'smooth' });
+          window.scrollTo({ top: 0 });
         });
       })();
     `;
@@ -70,6 +70,8 @@ const THEME_SWITCH_SCRIPT = `
 
         function sync() {
           const pref = preference();
+          const toggle = document.querySelector('[data-theme-toggle]');
+          if (toggle) toggle.setAttribute('aria-pressed', String(root.getAttribute('data-theme') === 'dark'));
           document.querySelectorAll('[data-theme-value]').forEach(function(option) {
             const selected = option.getAttribute('data-theme-value') === pref;
             option.setAttribute('aria-checked', selected ? 'true' : 'false');
@@ -77,8 +79,7 @@ const THEME_SWITCH_SCRIPT = `
           });
         }
 
-        function choose(option) {
-          const pref = option.getAttribute('data-theme-value');
+        function choose(pref) {
           apply(pref);
           try { localStorage.setItem('theme', pref); } catch (e) {}
           sync();
@@ -86,7 +87,10 @@ const THEME_SWITCH_SCRIPT = `
 
         document.addEventListener('click', function(event) {
           const option = event.target.closest && event.target.closest('[data-theme-value]');
-          if (option) choose(option);
+          if (option) choose(option.getAttribute('data-theme-value'));
+          if (event.target.closest?.('[data-theme-toggle]')) {
+            choose(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+          }
         });
 
         // Radio-group keyboard model: arrows move and select.
@@ -98,12 +102,12 @@ const THEME_SWITCH_SCRIPT = `
           event.preventDefault();
           const options = Array.from(option.parentNode.querySelectorAll('[data-theme-value]'));
           const next = options[(options.indexOf(option) + step + options.length) % options.length];
-          choose(next);
+          choose(next.getAttribute('data-theme-value'));
           next.focus();
         });
 
         media.addEventListener('change', function() {
-          if (preference() === 'system') apply('system');
+          if (preference() === 'system') { apply('system'); sync(); }
         });
 
         sync();
@@ -292,7 +296,7 @@ export default function SiteShell({
       )}
       <Analytics meta={meta} layout={layout} />
 
-      <Header />
+      <Header url={meta.url} />
 
       <main className="page-content" id="main-content" role="main">
         {!newsletterRail ? (

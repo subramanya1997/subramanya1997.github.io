@@ -2,6 +2,7 @@
 import WorkEntry from "@/components/cards/WorkEntry";
 import { pageMeta } from "@/lib/page-meta";
 import { getAbout } from "@/lib/site-data";
+import Landscape from "@/components/landscape/Landscape";
 import PageLayout from "@/components/site/PageLayout";
 
 const meta = pageMeta({
@@ -17,8 +18,9 @@ export default function Work() {
 
   return (
     <PageLayout meta={meta}>
-      <header className="index-header work-header">
-        <h1>{meta.title}</h1>
+      <header className="index-header work-header city-heading">
+        <h1>{meta.title}<span aria-hidden="true">.</span></h1>
+        <Landscape skyline="blr" />
       </header>
 
       <div className="work-container">

@@ -1,6 +1,4 @@
-// Header search trigger. Looks like a search box, but it is a link: with JS,
-// assets/js/components/search-palette.js intercepts the click (and "/" or
-// Cmd/Ctrl+K) and opens the search palette; without JS it goes to /search/.
+// The link opens the search palette with JS and goes to /search/ without it.
 function SearchIcon({ size }: { size: number }) {
   return (
     <svg
@@ -22,36 +20,17 @@ function SearchIcon({ size }: { size: number }) {
   );
 }
 
-export default function SearchForm() {
-  return (
-    <a
-      className="header-search"
-      href="/search/"
-      aria-label="Search posts and books"
-      aria-keyshortcuts="/ Meta+K Control+K"
-      data-search-open=""
-      data-preserve-lang=""
-    >
-      <SearchIcon size={15} />
-      <span className="header-search-label">Search…</span>
-      <kbd className="header-search-kbd" aria-hidden="true">
-        /
-      </kbd>
-    </a>
-  );
-}
-
-/** Icon-only trigger for narrow screens, where the box above is hidden. */
 export function SearchToggle() {
   return (
     <a
       className="search-toggle"
       href="/search/"
       aria-label="Search posts and books"
+      aria-keyshortcuts="/ Meta+K Control+K"
       data-search-open=""
       data-preserve-lang=""
     >
-      <SearchIcon size={17} />
+      <SearchIcon size={19} />
     </a>
   );
 }

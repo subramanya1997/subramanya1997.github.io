@@ -7,7 +7,7 @@
 // public/assets/css, and Tailwind's preflight would reset them. See
 // docs/internal/parity-notes.md.
 import type { Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Newsreader } from "next/font/google";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { getSiteConfig } from "@/lib/site-data";
@@ -21,6 +21,8 @@ const inter = Inter({
   display: "swap",
   variable: "--font-inter",
 });
+
+const display = Newsreader({ subsets: ["latin"], weight: "500", variable: "--font-display" });
 
 // Sets <html lang> from ?lang= before paint.
 const LANG_SCRIPT = `
@@ -56,7 +58,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#ffffff",
+  themeColor: "#fcfbf7",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -69,7 +71,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       data-default-lang={site.default_lang}
       data-supported-languages={languages}
       data-baseurl=""
-      className={inter.variable}
+      className={`${inter.variable} ${display.variable}`}
+      // Theme and language are applied before hydration by the scripts below.
+      suppressHydrationWarning
     >
       {/* SiteShell's bodyClass script sets a class before hydration. */}
       <body suppressHydrationWarning>

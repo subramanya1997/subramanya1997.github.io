@@ -3,14 +3,40 @@
 
   .reading-progress-bar {
     position: fixed;
-    top: 0;
+    top: calc(var(--header-height) - 1px);
     left: 0;
     width: 0%;
     height: 2px;
-    background: var(--accent);
-    opacity: 0.85;
+    background: var(--sunset);
+    pointer-events: none;
     z-index: 10000;
     transition: width 0.1s linear;
+  }
+
+  /* The wings follow scroll distance, so the bird rests when the reader does. */
+  @media (prefers-reduced-motion: no-preference) {
+    .reading-progress-bar::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      bottom: 4px;
+      width: 21px;
+      height: 10px;
+      background: var(--accent);
+      clip-path: polygon(0 0, 30% 14%, 50% 60%, 70% 14%, 100% 0,
+                         72% 36%, 50% 95%, 28% 36%);
+    }
+
+    @supports (animation-timeline: scroll()) {
+      .reading-progress-bar::after {
+        animation: wingbeat auto linear 60 alternate;
+        animation-timeline: scroll(root block);
+      }
+      @keyframes wingbeat {
+        to { clip-path: polygon(0 90%, 30% 14%, 50% 34%, 70% 14%, 100% 90%,
+                                70% 36%, 50% 58%, 30% 36%); }
+      }
+    }
   }
 
   .code-wrapper {

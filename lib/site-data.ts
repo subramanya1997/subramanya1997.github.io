@@ -158,8 +158,10 @@ export function getTagArchives(): TagArchive[] {
 
 /** Shared links for the desktop header and mobile menu. */
 export const NAV_LINKS: { title: string; url: string }[] = [
+  { title: "Home", url: "/" },
   { title: "Blog", url: "/blog/" },
   { title: "Work", url: "/work/" },
+  { title: "Publications", url: "/publications/" },
 ];
 
 export { getSiteConfig };
