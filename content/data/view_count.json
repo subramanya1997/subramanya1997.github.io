@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T01:08:54.776270",
+  "last_updated": "2026-12-24T01:09:05.952885",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -9,9 +9,9 @@
     },
     {
       "url": "/2025/04/28/oidc-a-proposal/",
-      "views": 4023,
-      "avg_duration_seconds": 168.2,
-      "engagement_rate": 64.92
+      "views": 4027,
+      "avg_duration_seconds": 168.0,
+      "engagement_rate": 64.96
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
@@ -27,15 +27,15 @@
     },
     {
       "url": "/2026/01/04/a-year-with-cursor-how-my-workflow-evolved-from-agent-to-architect/",
-      "views": 1936,
-      "avg_duration_seconds": 241.6,
+      "views": 1938,
+      "avg_duration_seconds": 241.4,
       "engagement_rate": 93.19
     },
     {
       "url": "/2025/12/26/context-graphs-my-thoughts-on-the-trillion-dollar-evolution-of-agentic-memory/",
-      "views": 1926,
-      "avg_duration_seconds": 361.5,
-      "engagement_rate": 92.44
+      "views": 1928,
+      "avg_duration_seconds": 361.2,
+      "engagement_rate": 92.45
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
@@ -212,16 +212,16 @@
       "engagement_rate": 89.82
     },
     {
+      "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
+      "views": 176,
+      "avg_duration_seconds": 30.5,
+      "engagement_rate": 89.38
+    },
+    {
       "url": "/2023/01/04/demystifying-the-shell-scripting-working-with-files-and-directories/",
       "views": 174,
       "avg_duration_seconds": 22.4,
       "engagement_rate": 88.39
-    },
-    {
-      "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
-      "views": 174,
-      "avg_duration_seconds": 30.8,
-      "engagement_rate": 89.26
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-advanced-techniques-and-best-practices/",
