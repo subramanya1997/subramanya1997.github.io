@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T01:09:05.952885",
+  "last_updated": "2026-12-25T01:09:14.421179",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -15,8 +15,8 @@
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
-      "views": 2826,
-      "avg_duration_seconds": 319.3,
+      "views": 2828,
+      "avg_duration_seconds": 319.2,
       "engagement_rate": 90.65
     },
     {
@@ -33,9 +33,9 @@
     },
     {
       "url": "/2025/12/26/context-graphs-my-thoughts-on-the-trillion-dollar-evolution-of-agentic-memory/",
-      "views": 1928,
-      "avg_duration_seconds": 361.2,
-      "engagement_rate": 92.45
+      "views": 1930,
+      "avg_duration_seconds": 360.9,
+      "engagement_rate": 92.46
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
@@ -57,9 +57,9 @@
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
-      "views": 1031,
-      "avg_duration_seconds": 165.2,
-      "engagement_rate": 92.23
+      "views": 1033,
+      "avg_duration_seconds": 165.0,
+      "engagement_rate": 92.25
     },
     {
       "url": "/2023/05/02/hybrid-search-for-e-commerce-with-pinecone-and-LLM/",
@@ -69,9 +69,9 @@
     },
     {
       "url": "/2026/02/01/openclaw-and-the-rise-of-user-built-intelligence-a-wake-up-call-for-saas/",
-      "views": 985,
-      "avg_duration_seconds": 103.1,
-      "engagement_rate": 94.39
+      "views": 987,
+      "avg_duration_seconds": 103.0,
+      "engagement_rate": 94.4
     },
     {
       "url": "/2025/09/09/beyond-non-deterministic-deconstructing-the-illusion-of-randomness-in-llms/",
@@ -81,9 +81,9 @@
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
-      "views": 806,
-      "avg_duration_seconds": 133.6,
-      "engagement_rate": 92.24
+      "views": 808,
+      "avg_duration_seconds": 133.3,
+      "engagement_rate": 92.26
     },
     {
       "url": "/2025/11/20/the-governance-stack-operationalizing-ai-agent-governance-at-enterprise-scale/",
@@ -111,15 +111,15 @@
     },
     {
       "url": "/2026/04/23/context-engineering-why-prompt-engineering-was-never-enough/",
-      "views": 644,
-      "avg_duration_seconds": 167.9,
-      "engagement_rate": 94.3
+      "views": 646,
+      "avg_duration_seconds": 167.5,
+      "engagement_rate": 94.32
     },
     {
       "url": "/2025/06/21/from-gateway-to-guardian-the-evolution-of-mcp-security/",
-      "views": 483,
-      "avg_duration_seconds": 40.4,
-      "engagement_rate": 63.32
+      "views": 485,
+      "avg_duration_seconds": 40.2,
+      "engagement_rate": 63.47
     },
     {
       "url": "/2026/08/17/break-in-break-out-ai-agent-security-in-2026/",
@@ -171,9 +171,9 @@
     },
     {
       "url": "/2022/12/21/version-control/",
-      "views": 259,
-      "avg_duration_seconds": 52.4,
-      "engagement_rate": 74.03
+      "views": 263,
+      "avg_duration_seconds": 51.6,
+      "engagement_rate": 74.44
     },
     {
       "url": "/2025/11/17/why-private-registries-are-the-future-of-enterprise-agentic-infrastructure/",
