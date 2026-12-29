@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T01:09:13.293559",
+  "last_updated": "2026-12-29T01:13:00.554659",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -57,9 +57,9 @@
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
-      "views": 1033,
-      "avg_duration_seconds": 165.0,
-      "engagement_rate": 92.25
+      "views": 1035,
+      "avg_duration_seconds": 164.7,
+      "engagement_rate": 92.26
     },
     {
       "url": "/2023/05/02/hybrid-search-for-e-commerce-with-pinecone-and-LLM/",
@@ -105,9 +105,9 @@
     },
     {
       "url": "/2026/01/19/the-agentic-workspace-a-strategic-imperative-for-the-next-era-of-saas/",
-      "views": 657,
-      "avg_duration_seconds": 91.3,
-      "engagement_rate": 93.26
+      "views": 661,
+      "avg_duration_seconds": 90.8,
+      "engagement_rate": 93.29
     },
     {
       "url": "/2026/04/23/context-engineering-why-prompt-engineering-was-never-enough/",
@@ -207,21 +207,21 @@
     },
     {
       "url": "/2025/11/14/from-espionage-to-identity-securing-the-future-of-agentic-ai/",
-      "views": 192,
-      "avg_duration_seconds": 35.6,
-      "engagement_rate": 89.4
+      "views": 194,
+      "avg_duration_seconds": 35.3,
+      "engagement_rate": 89.51
+    },
+    {
+      "url": "/2023/01/04/demystifying-the-shell-scripting-working-with-files-and-directories/",
+      "views": 176,
+      "avg_duration_seconds": 22.2,
+      "engagement_rate": 88.51
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-a-beginners-guide/",
       "views": 176,
       "avg_duration_seconds": 30.5,
       "engagement_rate": 89.38
-    },
-    {
-      "url": "/2023/01/04/demystifying-the-shell-scripting-working-with-files-and-directories/",
-      "views": 174,
-      "avg_duration_seconds": 22.4,
-      "engagement_rate": 88.39
     },
     {
       "url": "/2022/12/28/demystifying-the-shell-scripting-advanced-techniques-and-best-practices/",
