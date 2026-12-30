@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T01:13:00.554659",
+  "last_updated": "2026-12-30T01:09:28.240354",
   "view_counts": [
     {
       "url": "/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
@@ -9,9 +9,9 @@
     },
     {
       "url": "/2025/04/28/oidc-a-proposal/",
-      "views": 4027,
+      "views": 4029,
       "avg_duration_seconds": 168.0,
-      "engagement_rate": 64.96
+      "engagement_rate": 64.98
     },
     {
       "url": "/2026/01/01/what-are-context-graphs-really/",
@@ -39,8 +39,8 @@
     },
     {
       "url": "/2025/12/23/2025-the-year-agentic-ai-got-real-and-what-comes-next/",
-      "views": 1460,
-      "avg_duration_seconds": 97.7,
+      "views": 1464,
+      "avg_duration_seconds": 97.4,
       "engagement_rate": 94.97
     },
     {
@@ -51,15 +51,15 @@
     },
     {
       "url": "/2026/04/13/the-filesystem-is-the-database-why-agents-need-a-new-storage-primitive/",
-      "views": 1149,
-      "avg_duration_seconds": 297.2,
-      "engagement_rate": 92.06
+      "views": 1151,
+      "avg_duration_seconds": 297.8,
+      "engagement_rate": 92.07
     },
     {
       "url": "/2026/01/14/context-graphs-are-a-trillion-dollar-opportunity-but-who-captures-it/",
-      "views": 1035,
-      "avg_duration_seconds": 164.7,
-      "engagement_rate": 92.26
+      "views": 1037,
+      "avg_duration_seconds": 164.4,
+      "engagement_rate": 92.27
     },
     {
       "url": "/2023/05/02/hybrid-search-for-e-commerce-with-pinecone-and-LLM/",
@@ -75,9 +75,9 @@
     },
     {
       "url": "/2025/09/09/beyond-non-deterministic-deconstructing-the-illusion-of-randomness-in-llms/",
-      "views": 943,
-      "avg_duration_seconds": 230.5,
-      "engagement_rate": 88.42
+      "views": 945,
+      "avg_duration_seconds": 230.1,
+      "engagement_rate": 88.44
     },
     {
       "url": "/2026/02/23/the-saaspocalypse-a-survival-guide/",
@@ -93,9 +93,9 @@
     },
     {
       "url": "/2025/12/01/mcp-enterprise-readiness-how-the-2025-11-25-spec-closes-the-production-gap/",
-      "views": 745,
-      "avg_duration_seconds": 120.8,
-      "engagement_rate": 90.89
+      "views": 747,
+      "avg_duration_seconds": 120.5,
+      "engagement_rate": 90.91
     },
     {
       "url": "/2025/12/10/from-boom-to-build-out-the-state-of-enterprise-ai-in-2026/",
@@ -111,9 +111,9 @@
     },
     {
       "url": "/2026/04/23/context-engineering-why-prompt-engineering-was-never-enough/",
-      "views": 646,
-      "avg_duration_seconds": 167.5,
-      "engagement_rate": 94.32
+      "views": 648,
+      "avg_duration_seconds": 167.1,
+      "engagement_rate": 94.33
     },
     {
       "url": "/2025/06/21/from-gateway-to-guardian-the-evolution-of-mcp-security/",
@@ -159,9 +159,9 @@
     },
     {
       "url": "/2025/12/07/the-three-platform-problem-in-enterprise-ai/",
-      "views": 280,
-      "avg_duration_seconds": 62.6,
-      "engagement_rate": 96.55
+      "views": 282,
+      "avg_duration_seconds": 62.1,
+      "engagement_rate": 96.58
     },
     {
       "url": "/2025/07/21/the-architectural-revolution-why-ai-agents-shatter-traditional-design-patterns/",
